@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "updated": "07:30 KST",
+  "headline": "앤트로픽이 차기 모델 학습을 내년 1월로 미루고 속도 제한 입법을 촉구한 가운데, 오픈라우터에서 구글이 처음 앤트로픽을 앞질렀고 애플은 시리 AI 답변에 20여 곳 언론 기사를 붙인다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "앤트로픽, 차기 모델 사전학습을 내년 1월로 연기 — CEO는 속도 제한 법안 촉구",
+          "summary": "다리오 아모데이는 다음 모델의 사전학습 시작을 11월에서 2027년 1월로 최소 6주 늦춘다고 밝혔다. 기술 인력 100여 명을 정렬·보안·모니터링·안전장치 업무로 옮겼고, 위험 평가 의무화·독립 검증·자기개선 속도 제한 등 5원칙을 담은 에세이도 공개했다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+        },
+        {
+          "title": "오픈라우터 지출 1위에 구글 — 처음으로 앤트로픽 추월",
+          "summary": "AI 모델 중개 플랫폼 오픈라우터는 11월 29일 구글이 모델 제작사별 총지출 1위가 됐다고 밝혔다. 구글·앤트로픽 합산 지출에서 구글 비중이 10월 초 약 32%에서 50%를 넘었고, 11월 18일 나온 제미나이 4 네온이 배경으로 꼽힌다. 오픈라우터 내부 비중일 뿐 전체 시장 점유율은 아니며 '하루 기록'이라는 단서가 붙는다.",
+          "source": "TechStartups",
+          "url": "https://techstartups.com/2026/11/30/google-overtakes-anthropic-in-ai-model-spending-for-the-first-time-in-2026-openrouter-finds/"
+        },
+        {
+          "title": "애플, 시리 AI 답변에 AP·BBC·CNN 등 언론사 20여 곳 기사 연결",
+          "summary": "애플이 20곳이 넘는 뉴스 매체와 제휴해 시리 AI 답변에 보도 내용을 출처 링크와 함께 보여주기로 했다. 대가는 이용량에 따른 수익 풀에서 지급되는 방식이라고 전해졌다.",
+          "source": "Apple Newsroom",
+          "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+        },
+        {
+          "title": "영국 연금·복지 부처 사이버 공격, 총리 \"AI 도구로 가능했다\"",
+          "summary": "영국 총리는 11월 26~27일 유니버설 크레딧·국민연금 서비스를 멈춘 공격이 AI 도구의 도움을 받았다고 의회 위원회에 밝혔다. 하루 약 250만 명의 급여 지급은 유지됐고 현재까지 데이터 유출은 확인되지 않았다.",
+          "source": "City AM",
+          "url": "https://www.cityam.com/prime-minsiter-confirms-dwp-cyber-attack-was-ai-assisted/"
+        },
+        {
+          "title": "EU \"2030년 세계 컴퓨팅 용량 15% 확보\" 목표 제시",
+          "summary": "폰데어라이엔 집행위원장이 산업 AI 특사의 정책 문서를 공개했다. 6개 우선 분야와 10개 이니셔티브를 담았고 2027년 3월 진행 점검이 예정돼 있다.",
+          "source": "Eunews",
+          "url": "https://www.eunews.it/en/2026/11/30/the-eu-commissions-ai-plan-to-account-for-15-per-cent-of-global-computing-capacity-by-2030/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "IBM 그래니트 도클링 V2 — 문서를 구조화 데이터로 바꾸는 소형 모델",
+          "summary": "500M·20억 파라미터 두 가지 크기로 아파치 2.0 라이선스라 상업 이용이 가능하다. 500M 모델은 GPU 1장에서 초당 18.49쪽을 처리한다고 한다.",
+          "source": "FOSSWire",
+          "url": "https://fosswire.org/news/ibm-releases-granite-docling-v2-apache-20-vision-language-mo"
+        },
+        {
+          "title": "AWS '퀵 닥스·시트·슬라이드' 공개",
+          "summary": "re:Invent에서 문서·스프레드시트·발표자료를 AI로 만드는 서비스가 소개됐다. 퀵 닥스는 12월 프리뷰, 시트와 슬라이드는 2027년 1월 이어서 나온다.",
+          "source": "Amazon News",
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+        },
+        {
+          "title": "Ai2 올마이크로 — 완전 공개 소형 모델 5종",
+          "summary": "2.75억~27억 파라미터 기본 모델 5종과 중간 체크포인트 1,707개를 모두 공개했다. 27억 모델은 수학 벤치마크 MATH-500에서 77.3%를 기록했다.",
+          "source": "Allen Institute for AI",
+          "url": "https://allenai.org/blog/olmicro"
+        },
+        {
+          "title": "구글 검색 '개인 인텔리전스' 설정 분리",
+          "summary": "검색 기록 활용과 별개로 AI 학습 사용 여부를 따로 끌 수 있는 설정이 추가된다. 앞으로 몇 달에 걸쳐 전 세계에 적용된다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "title": "비도 AI, 원격 MCP 서버로 영상·이미지·오디오 모델 76종 연결",
+          "summary": "보도자료 제목 기준으로 챗GPT·클로드·커서·제미나이 안에서 76개 영상·이미지·오디오 모델을 부를 수 있게 했다. 세부 가격·조건은 확인하지 못했다.",
+          "source": "Manila Times(GlobeNewswire)",
+          "url": "https://www.manilatimes.net/2026/11/30/tmt-newswire/globenewswire/viddo-ai-launches-remote-mcp-server-putting-76-video-image-and-audio-models-inside-chatgpt-claude-cursor-and-gemini/2479792"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "ECB·BOJ도 12월 25bp 인상 전망 — 유로존 물가 4.0%",
+          "summary": "S&P글로벌은 연준에 이어 ECB가 2.75%, 일본은행이 1.50%로 12월에 각각 0.25%p 올릴 것으로 본다. 10월 유로존 헤드라인 물가는 4.0%, 근원 물가는 2.5%다. (11월 중순 발표 전망 기준이며 오늘 한국 수출·증시 수치는 확인하지 못해 싣지 않았다.)",
+          "source": "S&P Global Market Intelligence",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/global-economic-outlook-november-2026"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "영수증·메뉴판 PDF를 데이터로 — 무료 문서 변환 모델",
+          "summary": "그래니트 도클링 V2처럼 상업 이용이 가능한 오픈 문서 모델이 작아지고 있다.",
+          "tip": "거래명세서·견적서·메뉴판 PDF를 모아 두고, 이런 모델이나 이를 쓰는 도구로 표(품목·단가·수량)로 뽑아 엑셀에 붙여 보세요. 월말 정산과 원가 계산이 빨라집니다. 고객 서류는 내 PC·서버에서 돌리는 방식을 먼저 검토하세요."
+        },
+        {
+          "title": "AI 답변이 출처 링크를 붙이는 시대 — 내 가게 정보를 '인용되기 쉽게'",
+          "summary": "시리 같은 AI가 믿을 만한 출처 링크를 붙여 답하는 흐름이 커지고 있다.",
+          "tip": "영업시간·메뉴·가격·주차·예약 방법을 네이버 플레이스·구글 비즈니스 프로필·블로그에 같은 문장으로 맞춰 쓰고, 월 1회 최신으로 고치세요. 후기 답글에도 메뉴·위치를 자연스럽게 넣으면 AI가 읽을 정보가 늘어납니다."
+        },
+        {
+          "title": "영상·이미지 모델을 한 곳에서 비교해 쓰기",
+          "summary": "MCP로 여러 생성 모델을 챗봇 안에서 부르는 서비스가 늘고 있다.",
+          "tip": "같은 신메뉴 사진·15초 릴스 문구를 모델 2~3개에 똑같이 시켜 보고 가장 마음에 드는 결과만 유료 전환하세요. 한 달 예산 상한을 정해 두면 과금 부담을 줄일 수 있습니다. 가격·조건은 가입 전에 직접 확인이 필요합니다."
+        }
+      ]
+    }
+  ]
+}
