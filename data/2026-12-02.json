@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-02",
+  "updated": "07:30 KST",
+  "headline": "아마존이 첫 오픈웨이트 모델 '에르고'와 추론용 칩을 공개하고 AI 에이전트 규칙 검증 서비스까지 내놓은 가운데, 앤트로픽·오픈AI 수장이 나란히 AI 속도 제한을 촉구했다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "아마존, 첫 오픈웨이트 모델 '에르고'와 추론 전용 칩 공개",
+          "summary": "12월 1일 라스베이거스 연례 행사에서 코딩·업무용 오픈웨이트 모델 에르고를 공개했습니다. 아마존 베드록에서 초당 400토큰 넘게 생성한다고 밝혔고, 추론용 칩 '트레이니엄3SR'도 함께 내놨습니다. 중국 업체가 주도하는 오픈웨이트 시장에서 미국산 선택지를 내세웠습니다.",
+          "source": "Reuters(WHTC 재게재)",
+          "url": "https://whtc.com/2026/12/01/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference/"
+        },
+        {
+          "title": "AWS '그린라이트' 프리뷰 — AI 에이전트가 정해진 규칙을 어기지 못하게 수학적으로 검증",
+          "summary": "AI 에이전트가 정책 규칙을 벗어나지 않는지 자동 추론으로 확인하는 서비스가 프리뷰로 공개됐습니다. 클로드 코드·코덱스·키로용 플러그인 형태이며, 일부 대기업이 초기 테스트에 참여한다고 합니다(요약 매체 기준).",
+          "source": "GeekWire",
+          "url": "https://www.geekwire.com/2026/with-greenlight-aws-is-using-math-to-keep-ai-agents-from-going-rogue/"
+        },
+        {
+          "title": "오픈AI 수장도 '초지능 능력 한도' 주장 — 앤트로픽 CEO는 의회에 AI 학습 제한 요구",
+          "summary": "앤트로픽 CEO는 신모델로 차기 모델을 학습시키는 것을 60~90일 막고, 정부가 지나치게 강력한 모델의 개발을 중단시킬 권한을 갖도록 의회에 요청했습니다. 몇 시간 뒤 오픈AI의 올트먼·브록먼도 초지능 능력에 한도를 둬야 한다는 글을 냈습니다.",
+          "source": "Insurance Journal",
+          "url": "https://www.insurancejournal.com/news/national/2026/12/01/893999.htm"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "구글 '제미나이 4 네온' — 빠르고 저렴한 코딩·분석 모델",
+          "summary": "11월 18일 출시된 중간 가격대 모델로, 외부 벤치마크에서 코딩·금융·법률 과제에서 클로드 오퍼스 5.5와 비슷하거나 앞서면서 훨씬 빠르다는 평가가 나왔습니다. 토큰당 가격도 약 25% 낮다고 합니다(해당 매체 보도 기준).",
+          "source": "Android Headlines",
+          "url": "https://www.androidheadlines.com/2026/11/anthropic-openai-ai-slowdown-call-gemini-4-neon-comeback.html"
+        },
+        {
+          "title": "엔비디아 '네모트론 4' 오픈웨이트 모델 계열 발표",
+          "summary": "울트라·슈퍼·라이트닝 3가지 크기로 나뉘며, 슈퍼는 내년 초에 나올 예정이라 지금은 발표 단계입니다.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+        },
+        {
+          "title": "스텝펀 '스텝 5' — 100만 토큰 문맥의 6,000억 파라미터 모델",
+          "summary": "전문가 혼합(MoE) 구조로 토큰당 270억 파라미터만 활성화하며 100만 토큰 문맥을 지원한다고 알려졌습니다.",
+          "source": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/stepfun-launches-step-5-ai-model/"
+        },
+        {
+          "title": "차이나텔레콤 '싱4.1 프리뷰' — 화웨이 칩으로 학습한 오픈 모델",
+          "summary": "11월 30일 공개된 2,850억 파라미터 MoE 모델로 아파치 2.0 라이선스, 100만 토큰 문맥입니다.",
+          "source": "The Parameter",
+          "url": "https://theparameter.ai/a/china-telecom-xing-4-1-ascend-910c/"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "한국 연간 수출 1조 달러 돌파 — 반도체가 견인",
+          "summary": "AI 반도체 호황으로 한국이 미국·중국 등에 이어 연간 수출 1조 달러 국가가 됐다는 보도입니다. 11월 1~10일 수출은 335억 달러로 전년 대비 111.9% 늘었고 반도체가 절반(49.7%)을 차지했습니다.",
+          "source": "The Star / 헤럴드경제",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/19/south-korea-becomes-fourth-country-globally-to-hit-us1-trillion-exports-on-ai-chip-boom"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "빠르고 싼 모델로 문구 '대량 초안' 뽑기",
+          "summary": "네온처럼 빠르고 저렴한 모델이 늘면서 반복 작업의 비용 부담이 줄고 있습니다.",
+          "tip": "상품 상세 설명, 인스타 캡션 10개, 리뷰 답글 초안처럼 양이 많고 정답이 없는 글은 저렴한 모델로 한 번에 뽑고, 최종 한 줄만 직접 다듬으세요. 가격·원산지 같은 사실 정보는 꼭 직접 확인합니다."
+        },
+        {
+          "title": "자동화는 '하지 말 것' 규칙부터 적고 시작",
+          "summary": "AI 에이전트가 규칙을 어기지 않는지 검증하는 도구가 나올 만큼, 자동화의 안전장치가 화두입니다.",
+          "tip": "예약 답변·주문 응대 봇을 만들 때 '환불·할인 약속 금지', '개인정보 요청 금지', '애매하면 사장님에게 넘김'을 먼저 문장으로 적어 넣고, 처음 1~2주는 사장님 승인 후 발송하세요."
+        },
+        {
+          "title": "긴 자료를 한꺼번에 읽히는 분석",
+          "summary": "100만 토큰급 문맥 모델이 늘어 긴 자료를 통째로 넣고 분석하기 쉬워지고 있습니다.",
+          "tip": "지난 몇 달치 리뷰, 문의 카톡, 주문 메모를 한 파일로 모아 '자주 나온 불만 5가지와 칭찬 포인트'를 묻고, 결과를 다음 달 이벤트 문구와 메뉴·상품 개선에 반영해 보세요. 고객 이름·연락처는 지우고 넣습니다."
+        }
+      ]
+    }
+  ]
+}
