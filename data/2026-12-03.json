@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-03",
+  "updated": "07:30 KST",
+  "headline": "오픈AI의 상시 비서 '닷츠'가 전 세계로 풀리고 구글 검색이 '가게에 직접 전화하는 AI 에이전트'를 준비한다는 보도가 나왔으며, 애플은 오픈AI에 영업비밀 소송을 확대했다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "구글, 검색을 '이메일·쇼핑·업체 전화까지 하는 개인 AI 에이전트'로 바꾼다는 보도",
+          "summary": "내부 전략 문서를 근거로, 구글이 2027년부터 검색에서 사용자를 대신해 이메일을 보내고 쇼핑하고 업체에 전화까지 거는 에이전트를 계획 중이라는 보도입니다. 구글의 공식 발표는 아닙니다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/"
+        },
+        {
+          "title": "애플, 오픈AI 상대 소송 수정 제기 — 영업비밀 481건 침해 주장",
+          "summary": "애플이 오픈AI가 인력 영입 과정에서 최소 481건의 영업비밀을 가져갔다고 주장하며 기존 소송을 수정해 제출했습니다. 아직 주장 단계이며 판결은 나오지 않았습니다.",
+          "source": "Business Insider",
+          "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12"
+        },
+        {
+          "title": "AWS·앤트로픽, 클로드를 기업 자체 서버에서 쓰는 방식 최초 제공",
+          "summary": "AWS AI Factories와 아마존 베드록을 통해 클로드를 고객사 내부(온프레미스) 환경에서 쓸 수 있게 됐습니다. 데이터를 밖으로 내보내기 어려운 기업을 겨냥한 서비스입니다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+        },
+        {
+          "title": "EU, AI 누드 합성 앱 금지 — 최대 3,500만 유로 과징금",
+          "summary": "EU가 AI 법에 따라 이른바 '누디피케이션' 앱을 금지하고 위반 시 최대 3,500만 유로의 과징금을 물리기로 했다고 보도됐습니다.",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/eu-ai-act-nudification-apps-ban-fines"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "오픈AI '닷츠(Dots)' — 상시 가동 개인 AI 비서 전 세계 공개",
+          "summary": "제한 테스트를 거쳐 챗GPT 플러스·프로·비즈니스·엔터프라이즈 사용자에게 전 세계 제공됩니다. 모바일 앱이 개편돼 기능을 고정해 둘 수 있고, 업무를 맡기는 전용 이메일 주소는 추후 추가될 예정입니다.",
+          "source": "The Deep View",
+          "url": "https://www.thedeepview.com/articles/dots-opens-up-with-app-redesign-and-new-users"
+        },
+        {
+          "title": "클로드 애플워치 앱 — 손목에서 음성 대화·도구 실행 승인",
+          "summary": "음성으로 클로드와 대화하고, 연결된 도구가 하려는 작업을 손목에서 승인할 수 있습니다. 아이폰 연동이 필요하고 기업 계정은 관리자가 켜야 합니다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/"
+        },
+        {
+          "title": "메타 '뮤즈 참(Muse Charm)' — 299달러 AI 웨어러블",
+          "summary": "AI 에이전트 기능을 담은 웨어러블로 버라이즌 5G 요금제와 묶어 299달러에 판매를 시작한다고 메타가 밝혔습니다.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+        },
+        {
+          "title": "미라이(Mirai) — 인터넷 없이 맥에서 도는 AI 비서(비공개 베타)",
+          "summary": "애플 실리콘 맥에서 오프라인으로 작업을 처리하고 요청당 요금이 없다고 소개한 프리뷰입니다. macOS 27 이상이 필요하며 아직 비공개 베타입니다.",
+          "source": "X(trymirai)",
+          "url": "https://x.com/trymirai/status/2127795017045479852"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "미 10년물 금리 5% 돌파, 나스닥은 상승",
+          "summary": "12/1(현지) 미국 10년물 국채금리가 11.5bp 올라 5.07%가 됐지만 S&P500은 0.81%, 나스닥은 1.31% 올랐습니다. 이 수치는 자동 생성 브리핑 기준이라 원자료 확인이 필요합니다.",
+          "source": "Rio Times",
+          "url": "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/"
+        },
+        {
+          "title": "코스피 5,350선, 유로존 물가는 3.7%로 둔화",
+          "summary": "같은 자료에서 코스피는 1.24% 오른 5,350, 유로존 11월 물가상승률은 10월 4.0%에서 3.7%로 내려온 것으로 집계됐습니다.",
+          "source": "Rio Times",
+          "url": "https://www.riotimesonline.com/global-economy-briefing-december-2-2026/"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "AI가 가게에 전화하고 예약하는 시대 대비",
+          "summary": "구글 검색이 업체에 직접 전화·예약까지 하는 에이전트로 가고 있다는 보도(2027년 계획, 미확정)입니다.",
+          "tip": "지금 구글 비즈니스 프로필·네이버 플레이스의 영업시간, 메뉴, 가격, 예약 방법을 최신으로 맞추고 FAQ(주차, 반려동물, 단체석)를 글로 정리해 두세요. AI가 읽고 안내하기 쉬운 가게가 먼저 선택받습니다."
+        },
+        {
+          "title": "닷츠 같은 상시 비서에 반복 업무 맡기기",
+          "summary": "챗GPT 유료 사용자에게 상시 가동 개인 비서 닷츠가 전 세계로 열렸습니다.",
+          "tip": "유료 플랜을 쓰고 있다면 '매주 월요일 아침 이번 주 SNS 게시물 3개 초안', '후기 답글 초안', '재고·예약 메모 정리'처럼 주기가 정해진 일을 맡겨 보세요. 발행 전 사장님이 확인만 하면 하루 30분은 줄어듭니다."
+        },
+        {
+          "title": "손목에서 '승인만' 하는 업무 방식",
+          "summary": "클로드 애플워치 앱은 연결된 도구의 작업을 손목에서 승인할 수 있습니다(기업 계정은 관리자 설정 필요).",
+          "tip": "주방·매장에 서 있는 시간이 많다면 AI가 만든 답글·공지 초안을 손목에서 보고 승인하는 흐름을 시도해 보세요. 다만 고객에게 나가는 글은 승인 전 반드시 내용을 읽는 규칙을 정해 두세요."
+        }
+      ]
+    }
+  ]
+}
