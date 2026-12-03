@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-04",
+  "updated": "07:30 KST",
+  "headline": "구글이 검색 기록을 AI 학습에 쓰지 않도록 거부하는 설정을 넣기로 하고, 엔비디아는 칩 위치 추적을 강화했으며, 이미지·영상을 한 번에 검색하는 미스트랄 소형 모델과 글·프롬프트로 랜딩페이지를 만드는 에피소드가 나왔다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "구글, 검색 기록은 남기되 AI 학습엔 쓰지 않는 선택권 추가",
+          "summary": "소비자 단체 비판과 법률사무소 조사 이후 구글이 AI 학습 정책을 되돌렸다. 검색 기록은 그대로 두면서 향후 생성형 AI 학습에는 쓰지 않도록 끄는 설정이 들어간다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+        },
+        {
+          "title": "엔비디아, 칩 통제 강화 — 보안·준법 임원 신설과 GPU 위치 확인 소프트웨어",
+          "summary": "미국 밖 고객이 특수 AI 클라우드 서비스를 쓰려면 GPU 위치 검증에 도움이 될 수 있는 모니터링 소프트웨어를 써야 한다. 보안·규정 준수 담당 임원 자리도 새로 만든다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+        },
+        {
+          "title": "AI 가격 책정 플랫폼 '칼리브레이트', 주유소 담합 혐의 집단소송",
+          "summary": "주요 주유소 업체들이 쓰는 AI 가격 책정 도구가 연료 가격을 담합하게 만들었다는 혐의로 집단소송에 휘말렸다. 가격을 알고리즘에 맡기는 관행의 법적 위험을 보여 준다.",
+          "source": "Gizmodo",
+          "url": "https://gizmodo.com/ai-pricing-platform-used-by-major-gas-stations-sued-for-alleged-price-fixing-2000846974"
+        },
+        {
+          "title": "미국 대입시험 운영기관 칼리지보드, AI 관련 정보 유출 사고 공개",
+          "summary": "SAT 관련 학생·전문가 정보가 노출된 사고로, 보도에 따르면 AI가 연루됐다. 구체적 경위는 추가 확인이 필요하다.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "커서, 코딩 제품을 '그록 빌드'로 통합",
+          "summary": "커서가 스페이스XSI의 코딩 제품과 합쳐 '그록 빌드' 브랜드로 내놓고 데스크톱 앱 이름도 바꾼다고 포럼에 공지했다.",
+          "source": "Cursor 포럼",
+          "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623"
+        },
+        {
+          "title": "미스트랄 멀티모달 임베드(클립스트랄) — 이미지·영상·다국어 글을 한 공간에서 검색",
+          "summary": "12억 파라미터 오픈웨이트 모델로, 이미지·영상·글을 같은 벡터 공간에 넣어 의미로 찾게 한다. 미스트랄은 40억 이하 오픈 모델보다 검색 성능이 낫다고 주장한다.",
+          "source": "Mistral AI (X)",
+          "url": "https://x.com/MistralAI/status/2127405079850271079"
+        },
+        {
+          "title": "클로드 시큐리티 for 깃허브 액션 — 코드 변경 자동 보안 검토",
+          "summary": "제안된 코드 변경을 자동으로 보안 검토하고 수정안을 제시하며 문제가 있으면 병합을 막을 수 있다.",
+          "source": "ClaudeDevs (X)",
+          "url": "https://x.com/ClaudeDevs/status/2127487260300079139"
+        },
+        {
+          "title": "에피소드(Episode) — 피그마·URL·프롬프트로 편집 가능한 랜딩페이지·광고 제작",
+          "summary": "피그마 파일, 클로드 디자인 결과물, URL, 문장 설명을 편집 가능한 랜딩페이지와 광고로 바꿔 주며 무료 플랜이 있다.",
+          "source": "Product Hunt",
+          "url": "https://www.producthunt.com/products/episode-2"
+        },
+        {
+          "title": "에이전트클로크 프리라우터 — 외부 AI로 보내기 전 민감 고객정보를 대체 데이터로 바꿈",
+          "summary": "개발자는 AI 비용을 최대 80% 줄일 수 있다고 주장한다. 주장 수치는 검증되지 않았다.",
+          "source": "X (개발자 게시물)",
+          "url": "https://x.com/peteryared/status/2127449095648534826"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "코스피, 반도체 수출 호조 속 4거래일 연속 상승",
+          "summary": "12월 1일 코리아타임스는 강한 반도체 수출이 투자 심리를 끌어올려 코스피가 4거래일 연속 올랐다고 전했다.",
+          "source": "Korea Times",
+          "url": "https://www.koreatimes.co.kr/economy/20261201/kospi-extends-4-day-winning-streak-as-strong-chip-exports-lift-investor-sentiment"
+        },
+        {
+          "title": "일본 수출, 14개월 만에 감소 전환",
+          "summary": "반도체 생산이 줄면서 일본 수출이 14개월 연속 증가 뒤 예상 밖으로 줄었다고 세마포가 전했다.",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/11/30/2026/surprise-fall-in-japans-exports-on-declining-semiconductor-output"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "문구만 바꿔 쓰는 랜딩페이지·광고 제작",
+          "summary": "에피소드는 URL이나 문장 설명만으로 편집 가능한 랜딩페이지와 광고를 만들어 준다.",
+          "tip": "이벤트나 신메뉴가 생길 때마다 기존 가게 소개 URL과 '주말 한정 2인 세트, 예약 링크 포함' 같은 한 줄 설명을 넣어 페이지 초안을 뽑고, 사진과 가격만 직접 고쳐 인스타 광고 링크로 쓰세요. 무료 플랜부터 써 보고 결과물이 마음에 들 때만 유료로 넘어가면 됩니다."
+        },
+        {
+          "title": "고객 정보는 가리고 AI에 맡기기",
+          "summary": "에이전트클로크 같은 도구는 외부 AI로 보내기 전에 민감 정보를 대체 데이터로 바꾼다.",
+          "tip": "예약 문의나 후기 답변 초안을 AI에게 시킬 때 고객 이름·전화번호는 지우거나 '고객A'로 바꿔서 붙여 넣는 습관부터 들이세요. 직원이 있다면 이 규칙을 한 줄로 적어 공유해 두면 사고를 줄일 수 있습니다."
+        },
+        {
+          "title": "사진·영상 자료를 의미로 찾는 검색",
+          "summary": "미스트랄 멀티모달 임베드는 이미지·영상·글을 같은 기준으로 검색하게 해 주는 오픈 모델이다.",
+          "tip": "몇 년간 쌓인 메뉴 사진과 릴스 원본을 '비 오는 날 국물 요리'처럼 문장으로 찾을 수 있는 내 자료실을 만드는 데 쓸 수 있습니다. 직접 구축은 개발이 필요하니 우선은 이 기능을 넣은 앱이 나오는지 지켜보세요."
+        }
+      ]
+    }
+  ]
+}
