@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-08",
+  "updated": "07:30 KST",
+  "headline": "미 국가안보국(NSA)이 최첨단 AI 모델을 비공개로 심사한다는 보도와 애플의 'AI 에이전트용 앱스토어' 검토 소식이 나왔고, 오픈 웹 에이전트 'MolmoWeb 2' 등 오픈 모델이 공개됐으며, 이번 주 미 연준 회의(12월 8~9일)에 시장 관심이 쏠립니다.",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "NSA, 최첨단 AI 모델을 비공개로 심사 — 일부는 회수시켰다는 보도",
+          "summary": "악시오스 보도를 AI 위클리가 인용한 내용으로, 미 NSA가 프런티어 AI 모델을 비공개로 검토하고 이미 여러 모델을 거둬들이게 했다는 내용입니다. 세부 내용은 원문 확인이 필요합니다.",
+          "source": "AI Weekly(Axios 인용)",
+          "url": "https://aiweekly.co/alerts/nsa-secretly-reviews-frontier-ai-models-pulls-back-several"
+        },
+        {
+          "title": "애플, AI 에이전트용 앱스토어 도입 검토",
+          "summary": "블룸버그 보도를 AI 위클리가 인용한 내용으로, 애플이 AI 에이전트를 사고파는 앱스토어 형태의 장터를 검토 중이라고 합니다. 확정된 계획은 아닙니다.",
+          "source": "AI Weekly(Bloomberg 인용)",
+          "url": "https://aiweekly.co/alerts/apple-weighs-app-store-for-ai-agents-to-protect-20b-business"
+        },
+        {
+          "title": "TD은행, 직원 약 2만 명에게 에이전트형 AI 운영 중이라고 밝혀",
+          "summary": "캐나다 TD은행이 약 2만 명 직원이 쓰는 에이전트형 AI를 가동 중이라고 보고했다는 소식입니다. 대기업이 AI를 실무에 대규모로 쓰기 시작했다는 사례입니다.",
+          "source": "AI Weekly",
+          "url": "https://aiweekly.co/editors-blog/edgar-radar-2026-12-06"
+        },
+        {
+          "title": "텐센트, 오픈 가중치 모델 'Hy4'와 'HyProver' 공개",
+          "summary": "텐센트가 자사 모델이 미해결 수학 문제 65개를 풀었다고 주장하며 모델 가중치를 공개했습니다. 성능 주장은 텐센트 자체 발표이며 독립 검증은 확인하지 못했습니다.",
+          "source": "Tencent",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+        },
+        {
+          "title": "싱가포르 OCBC, 메타 AI 에이전트 '뮤즈' 차단했지만 로그인 화면엔 접근",
+          "summary": "OCBC은행이 메타의 AI 에이전트 접속을 막았으나, 테스트에서 에이전트가 로그인 페이지까지는 도달하는 것으로 나타났다는 보도입니다.",
+          "source": "IBTimes Singapore",
+          "url": "https://www.ibtimes.sg/ocbc-blocks-metas-ai-agent-banking-platform-muse-still-reaches-its-login-page-97114"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "MolmoWeb 2 (Ai2) — 오픈 웹 브라우징 에이전트",
+          "summary": "Ai2가 4B·9B·27B 크기의 시각 기반 웹 에이전트를 공개했습니다. 가중치·학습 데이터·코드가 모두 공개되며 강화학습으로 긴 브라우저 작업을 수행합니다.",
+          "source": "NoCode MBA AI 릴리스 트래커",
+          "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+        },
+        {
+          "title": "DR Tulu 2 (Ai2) — 4B 크기 오픈 딥리서치 에이전트",
+          "summary": "강화학습으로 훈련한 소형 오픈 리서치 에이전트로, 모의 검색 환경을 만드는 DR-Anything 프레임워크와 함께 공개됐습니다.",
+          "source": "NoCode MBA AI 릴리스 트래커",
+          "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+        },
+        {
+          "title": "InfiX-V1 — 첫 오픈소스 MoE 언어모델 계열",
+          "summary": "전체 2,090억·활성 140억 파라미터의 전문가 혼합(MoE) 모델로, PACE 학습 방식을 적용했다고 합니다.",
+          "source": "NoCode MBA AI 릴리스 트래커",
+          "url": "https://www.nocode.mba/ai-release-tracker/2026/12"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "미 연준 12월 8~9일 FOMC — 기준금리 3.75~4.00%, 인플레 지표 높은 수준",
+          "summary": "결정과 점도표는 미국 동부시간 9일 오후 2시(한국시간 10일 오전 4시) 발표됩니다. 10월 PCE 물가는 전년 대비 3.8%, 근원 3.3%이고 3분기 GDP는 연율 4.3% 성장했습니다. 11월 CPI는 10일 발표 예정입니다.",
+          "source": "GO Markets",
+          "url": "https://gomarkets.com/en-eu/articles/another-25-bps-fed-hike-how-decembers-fomc-dot-plot-could-reshape-wall-street-into-2027"
+        },
+        {
+          "title": "S&P글로벌 전망: 유가 변동 크고 2027년 성장률 하향 조정 추세",
+          "summary": "브렌트유는 10월 말 배럴당 116달러 넘게 치솟았다가 11월 상반기 평균 약 96달러로 내렸습니다. 2027년 성장률 전망은 전반적으로 낮아지는 추세이며, 11월 중순 자료라 현재 시세와 다를 수 있습니다.",
+          "source": "S&P Global Market Intelligence",
+          "url": "https://www.spglobal.com/market-intelligence/en/news-insights/research/2026/11/global-economic-outlook-november-2026"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "AI 에이전트가 손님·거래처 역할까지 — 가게 정보를 '기계가 읽기 쉽게'",
+          "summary": "애플이 AI 에이전트 장터를 검토하고 대기업이 에이전트를 대규모로 쓰는 흐름에서, 앞으로 AI가 대신 가게를 찾고 비교하는 일이 늘 수 있습니다.",
+          "tip": "네이버 플레이스·구글 비즈니스 프로필의 영업시간, 메뉴·가격, 예약 방법, 주차 정보를 오늘 한 번에 최신으로 맞추세요. 같은 정보를 인스타 소개글에도 똑같이 적어두면 AI가 가게를 더 정확히 안내합니다."
+        },
+        {
+          "title": "오픈 웹 에이전트로 반복 웹 업무 줄이기",
+          "summary": "MolmoWeb 2 같은 오픈 에이전트는 화면을 보고 브라우저를 조작하는 방향으로 발전 중입니다. 아직 개발자용 공개 단계라 바로 쓰기보다 흐름을 파악해 두는 용도입니다.",
+          "tip": "지금은 경쟁 가게 가격 확인, 리뷰 모아보기, 재고·주문 사이트 점검처럼 '매일 반복하는 웹 클릭 업무'를 목록으로 적어 두세요. 상용 에이전트 도구가 나오면 어떤 업무부터 맡길지 바로 정할 수 있습니다."
+        },
+        {
+          "title": "AI 에이전트 접근을 막는 은행 사례 — 사장님 계정 보안 점검",
+          "summary": "OCBC 사례처럼 AI 에이전트의 로그인 접근이 보안 이슈가 되고 있습니다.",
+          "tip": "쇼핑몰 관리자·배달앱·SNS 계정에 2단계 인증을 켜고, 공용 비밀번호는 비밀번호 관리자로 바꾸세요. AI 도구에 로그인 정보를 맡길 때는 별도 권한 제한 계정을 만드세요."
+        }
+      ]
+    }
+  ]
+}
