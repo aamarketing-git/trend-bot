@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-13",
+  "updated": "07:30 KST",
+  "headline": "앤트로픽이 클로드 듀엣을 150개국에 정식 개방하는 한편 차기 모델 학습을 미뤘고, 딥시크 상장 추진과 AI 데이터센터 중단 소식이 겹치며 AI 투자 열기와 불안이 함께 나타났다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "앤트로픽, 자동화 AI 연구 위험도를 '불확실'로 상향…차기 모델 사전학습 연기",
+          "summary": "앤트로픽이 내부 모델 '모델 7'이 경고 기준을 넘었다며 AI가 AI 연구를 자동화하는 위험 평가를 '불확실'로 올렸고, 다음 대형 모델의 사전학습을 내년 1월로 미루기로 했다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/"
+        },
+        {
+          "title": "딥시크, 내년 상하이 상장 추진…기업가치 약 2,500억 달러 검토",
+          "summary": "로이터 보도를 인용한 브리핑에 따르면 딥시크가 내년 초 신고를 목표로 상장을 검토 중이며 거론되는 기업가치는 약 2,500억 달러다. 복수 소식통 인용 보도라 확정된 계획은 아니다.",
+          "source": "Distill Intelligence(로이터 인용)",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11"
+        },
+        {
+          "title": "엔스케일, 앤트로픽이 450억 달러 규모 임차를 약속한 데이터센터 일시 중단",
+          "summary": "영국 AI 인프라 업체 엔스케일이 앤트로픽이 컴퓨팅 임차를 약속했던 데이터센터를 일시 중단했다고 보도됐다. 최근 불거진 AI 인프라 자금 우려를 다시 보여주는 사례다.",
+          "source": "Distill Intelligence(모틀리풀 인용)",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11"
+        },
+        {
+          "title": "영국 항소법원 '모델 가중치는 침해 복제물이 아니다' — 게티 vs 스태빌리티AI",
+          "summary": "영국 항소법원이 이미지 생성 모델의 학습된 가중치 자체는 저작권을 침해한 복제본이 아니라고 판단했다. 생성물의 침해 여부와는 별개의 쟁점이다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "클로드 '듀엣', 대기자 명단 없이 150개국 이상에 정식 출시",
+          "summary": "앤트로픽이 클로드 듀엣의 연구 프리뷰 꼬리표를 떼고 150개 이상 국가에 대기 없이 열었다. 오퍼스 5.5 기반이며 EEA·영국·스위스는 제외된다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/"
+        },
+        {
+          "title": "블랙포레스트랩스 '플렁 8B' — 이미지 모델 기법을 쓴 첫 언어모델",
+          "summary": "플럭스 개발사가 이미지 생성에 쓰던 확산 방식 기법을 텍스트 생성에 적용한 첫 언어모델 '플렁 8B'를 공개했다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/black-forest-labs-releases-flung-8b-its-first-language-model-built-with-its-flux-image-generation-technique/"
+        },
+        {
+          "title": "문샷AI '키미 워크', 30개 이상 앱과 연결",
+          "summary": "문샷AI가 업무용 에이전트 '키미 워크'를 30개 이상의 앱과 연동했다고 12월 11일 밝혔다.",
+          "source": "Distill Intelligence(링크드인 인용)",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11"
+        },
+        {
+          "title": "마이크로소프트 'MAI 코드 2.1'·깃허브 코파일럿 이미지 생성, 퍼플렉시티 API 브라우저 자동화",
+          "summary": "12월 11일 자 업계 타임라인에 마이크로소프트의 코딩 모델 MAI 코드 2.1과 깃허브 코파일럿 이미지 생성, 퍼플렉시티 API의 브라우저 자동화 도구가 올라왔다. 1차 발표문은 확인하지 못해 세부 기능은 적지 않는다.",
+          "source": "WorldAttention(타임라인)",
+          "url": "https://worldattention.com/stories/december-2026-major-technology-firms-ai-product-launches-5612fadadf"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "연준 점도표: 17명이 내년 추가 인상 2회 이상 전망",
+          "summary": "12월 9일 연준이 기준금리를 4.00~4.25%로 0.25%p 올렸고, 점도표 위원 18명 중 17명이 2027년 최소 두 번 더 올릴 것으로 봤다. KB는 2027년 말 금리 전망이 4.1%에서 4.6%로 올랐다고 정리했다. 워시 의장 발언은 덜 매파적으로 읽혔다.",
+          "source": "KB의 생각",
+          "url": "https://kbthink.com/investment/fx/daily/261210.html"
+        },
+        {
+          "title": "원/달러 1,320원 안팎 — 외국인 순매도가 환율 상단 부담",
+          "summary": "금리 인상 직후 원/달러 15시 30분 기준 환율은 1,321.2원으로 소폭 올랐고, 외국인이 코스피에서 약 3,314억 원 순매도해 원화 약세를 눌렀다고 연합뉴스가 전했다.",
+          "source": "연합뉴스(한민족센터)",
+          "url": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1452413"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "업무 AI 비서의 '정식 개방' — 반복 업무는 한곳에 모아 맡기기",
+          "summary": "클로드 듀엣이 대기 없이 열리면서 작은 팀도 쓸 수 있게 됐다.",
+          "source": "Claude Duet 출시 기사",
+          "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+          "tip": "주문·문의·후기 답변 문구를 매주 쓰는 사장님이라면, 이번 주 반복 업무 3가지를 적어 AI 비서의 작업 목록에 넣고 초안만 맡겨 보세요. 고객 개인정보는 빼고 시작하고, 지역 제한(EEA·영국·스위스 제외)은 확인하세요."
+        },
+        {
+          "title": "앱 30개 연결 에이전트 흐름 — 예약·주문·후기를 한 번에 정리",
+          "summary": "키미 워크처럼 여러 앱을 묶는 업무 에이전트가 늘고 있다.",
+          "source": "Distill Intelligence",
+          "url": "https://www.distillintelligence.com/briefings/ai-leaders-2026-12-11",
+          "tip": "스마트스토어·예약앱·메신저에 흩어진 문의를 하루 한 번 요약하게 시험해 보세요. 처음엔 읽기 권한만 주고 결과를 직접 확인한 뒤 답장 초안까지 넓히는 순서가 안전합니다."
+        },
+        {
+          "title": "AI 이미지 저작권 판결 — 광고 이미지 출처 기록 남기기",
+          "summary": "영국 법원은 모델 가중치 자체는 침해 복제물이 아니라고 봤지만, 생성물이 침해인지는 따로 따져야 한다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/",
+          "tip": "메뉴판·SNS 광고에 AI 이미지를 쓸 땐 사용한 도구·프롬프트·날짜를 파일로 남기고, 유명 브랜드·캐릭터·작가 화풍을 그대로 요청하지 마세요. 상업 이용 조건은 도구 약관에서 확인하세요."
+        }
+      ]
+    }
+  ]
+}
