@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-15",
+  "updated": "07:30 KST",
+  "headline": "엔비디아·MS·오픈AI가 AI 에이전트 호환 컨소시엄을 꾸리고 알리바바·미니맥스의 저렴한 신규 모델이 나왔으며, 코스피는 5% 급락 뒤 1%대 반등했지만 외국인은 7거래일째 팔았다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "엔비디아·MS·오픈AI·노션, AI 에이전트 호환 컨소시엄 추진",
+          "summary": "서로 다른 회사의 AI 에이전트가 함께 작동하도록 호환성을 높이는 컨소시엄을 만든다는 보도가 나왔다. 앤트로픽의 MCP, 구글의 A2A 같은 기존 표준 위에 쌓는 방식이며 다른 개발사의 참여도 열어둘 계획이다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        },
+        {
+          "title": "영국, AI 안전 표준 초안 3종 공개",
+          "summary": "영국 AI보안연구소가 실패 탐지·사람 개입, 개발 속도 투명성, 위험 평가·문서화에 관한 자발적 표준 초안을 냈다. G20 논의에 앞선 것으로, 총리는 2027년 맨체스터 정상회의에서 국제 합의를 목표로 한다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        },
+        {
+          "title": "AI 에이전트 호출이 토큰 사용의 79%, 평균 단가는 84% 하락",
+          "summary": "오픈라우터 분석에 따르면 에이전트형 API 사용이 올해 11월 토큰 사용의 79%로 늘었고(작년 12월 19%), 유료 토큰 100만 개당 평균 가격은 0.88달러에서 0.14달러로 내렸다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        },
+        {
+          "title": "캘리포니아, 주요 AI 기업에 외부 안전 감사인 상주 법안 추진",
+          "summary": "'어슈어 법안'은 독립 감사인을 대형 AI 기업 안에 두고 주가 개발·사용을 멈출 수 있게 하는 내용이다. 아직 입법되지 않았고 주 검찰총장이 지지하고 있다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "알리바바 Qwen4-35B-A3B — 노트북에서도 도는 오픈 모델",
+          "summary": "아파치 2.0 라이선스의 멀티모달 모델로 토큰당 30억 개 파라미터만 활성화하고 컨텍스트 100만 토큰을 지원한다. 압축본은 24~32GB 노트북에서 돌릴 수 있고, 관리형 API는 입력 100만 토큰당 0.06달러다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        },
+        {
+          "title": "미니맥스 M4 — 비엔비디아 칩에 최적화된 신형 모델",
+          "summary": "컨텍스트 100만 토큰, 추론 강도 5단계를 지원하며 API 가격은 입력 0.80달러·출력 3.10달러(100만 토큰당)다. 오픈 가중치는 예고됐지만 시기와 라이선스는 아직 미정이다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        },
+        {
+          "title": "구글 애널리틱스 'Ask Advisor' 베타",
+          "summary": "제미나이 기반으로 내 사이트 데이터를 질문하면 시각화·인사이트와 보고서 링크를 돌려주는 대화형 도구다. 현재는 영어 속성 대상 베타다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        },
+        {
+          "title": "서치콘솔 API에 AI 개요·AI 모드 성과 데이터 추가",
+          "summary": "AI 개요, AI 모드, 디스커버의 클릭·노출·클릭률을 페이지·국가·기기·날짜별로 받을 수 있게 됐다. 인증된 유튜브·인스타그램·틱톡·X 속성도 대량 내보내기를 지원한다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "코스피 5%대 급락 딛고 1.32% 반등한 5,131.24 마감",
+          "summary": "전 거래일 급락 뒤 반등했으나 외국인은 7거래일째 순매도를 이어가 지수는 고점 대비 상승폭을 일부 반납했다. 코스닥은 3.71% 반등했다.",
+          "source": "네이트뉴스",
+          "url": "https://m.news.nate.com/view/20261214n26625"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "광고 문구는 직접 쓰고, AI는 변형안 제작용으로",
+          "summary": "구글애즈 1,190개 계정 분석에서 광고주가 쓴 헤드라인이 전환 비교의 52%에서 이겼고 AI 문구는 42%였다. 다만 관찰 연구이며 AI 문구는 클릭률이 더 높은 경우도 많았다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+          "tip": "가게의 강점·가격·후기 문구는 사장님이 직접 쓰고, AI에게는 같은 내용을 5가지 말투로 바꿔 달라고 해서 A/B로 돌려보세요. 2주 뒤 전환(예약·전화·주문)이 높은 쪽만 남기면 됩니다."
+        },
+        {
+          "title": "AI 검색에서 우리 가게가 얼마나 보이는지 확인",
+          "summary": "서치콘솔에서 AI 개요·AI 모드 클릭과 노출을 볼 수 있게 됐다. 한 조사에서는 설명형 글은 노출만 많고 클릭이 적었고, 다운로드·목록·계정 페이지가 방문을 더 끌었다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+          "tip": "쇼핑몰·블로그를 서치콘솔에 등록해 AI 노출 항목을 월 1회 확인하세요. 클릭이 적은 설명 글에는 메뉴판·가격표·예약 링크·지도 버튼을 붙여 '다음 행동'을 만들어 주세요."
+        },
+        {
+          "title": "구글 애널리틱스에 말로 물어보는 분석",
+          "summary": "Ask Advisor로 '지난달 어느 유입이 주문으로 이어졌나' 같은 질문을 하면 답과 보고서 링크를 받는다. 아직 영어 속성 베타다.",
+          "source": "마케팅프로프스 주간 AI 업데이트(12/11)",
+          "url": "https://www.marketingprofs.com/opinions/2026/56501/ai-update-december-11-2026-ai-news-and-views-from-the-past-week",
+          "tip": "애널리틱스를 이미 쓰는 쇼핑몰이라면 영어 속성 베타에서 '지난 30일 구매 전환이 가장 높은 유입 채널은?'처럼 질문 3개만 정해 매주 같은 질문으로 비교하세요."
+        }
+      ]
+    }
+  ]
+}
