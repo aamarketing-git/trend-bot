@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-16",
+  "updated": "07:30 KST",
+  "headline": "오픈AI '스카이다이브'가 맥 화면을 직접 조작하고 클링 4.5·일레븐랩스 더빙이 영상 제작을 쉽게 만든 가운데, 코스피는 AI 투자 회수 우려로 2.36% 급락해 5,010에 마감했다.",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "퍼플렉시티, 기업가치 350억 달러로 투자 유치",
+          "summary": "엔비디아가 참여한 새 투자 라운드에서 평가받았다. CEO는 연 매출이 4.5배 늘고 현금 소진은 47% 줄었다고 밝혔다(CEO 본인 게시글 기준).",
+          "source": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/14/perplexity-ai-reveals-nvidia-backed-it-with-fresh-funding-at-a-cool-35b-valuation/"
+        },
+        {
+          "title": "메타 '프로젝트 벨럼' — 책 2천만 권 스캔 계획 드러나",
+          "summary": "법원 공개 문서에 따르면 메타는 AI '뮤즈' 학습용으로 책을 대량 구매해 스캔하려 했다. 메타는 공정이용을 주장한다.",
+          "source": "CNET",
+          "url": "https://www.cnet.com/tech/services-and-software/project-vellum-meta-destroys-books-ai-training-meta-fair-use/"
+        },
+        {
+          "title": "미 의회 초당적 제안: 일부 AI 모델 출시를 상무부가 심사·차단",
+          "summary": "특정 AI 모델의 공개 전에 정부가 검토하거나 막을 수 있게 하고, 사이버 위협 정보 공유를 의무화하는 방안이 논의되고 있다.",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models"
+        },
+        {
+          "title": "영국 경쟁당국, 메타에 왓츠앱 내 타사 AI 에이전트 유지 명령",
+          "summary": "조사 중 임시 조치로, 조사 개시(12월 9일) 이전 조건을 유지하라는 내용이다.",
+          "source": "Engadget",
+          "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/"
+        },
+        {
+          "title": "한국 정부 'AI for All' — 2030년까지 전 국민 무료 AI 에이전트 추진",
+          "summary": "전화·문자·TV·카카오톡으로 쓰는 보조금 기반 AI 에이전트 계획이 보도됐다. 51개 기업이 참여한다고 한다.",
+          "source": "Trak.in",
+          "url": "https://trak.in/stories/south-korea-free-nationwide-ai-for-all-agents/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "오픈AI '스카이다이브' — 음성·텍스트로 맥을 조작",
+          "summary": "챗GPT가 실시간 화면을 보며 맥을 직접 다루고, 사용자는 언제든 개입할 수 있다. 우선 프로·비즈니스 프리미엄 사용자의 macOS에서 제공되고 윈도는 예정이다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        },
+        {
+          "title": "클링 4.5 프리뷰 — 한 번에 최대 45초 영상",
+          "summary": "저렴한 480p '초안 모드'로 먼저 확인한 뒤 1080p로 최종 출력하는 방식이다. 구독자 대상 우선 공개.",
+          "source": "TechNode",
+          "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/"
+        },
+        {
+          "title": "일레븐랩스 더빙 v2.5 — 90개 이상 언어로 원래 목소리 유지",
+          "summary": "영상·노래를 원래 화자의 목소리와 연기를 살린 채 여러 언어로 더빙한다.",
+          "source": "ElevenLabs",
+          "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5"
+        },
+        {
+          "title": "클로드 맞춤 홈 화면 위젯(베타)",
+          "summary": "말로 요청하면 연결된 앱 데이터를 보여주는 위젯을 아이폰·아이패드·안드로이드용으로 만들어 준다. 프로·맥스·울트라 대상 베타.",
+          "source": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/"
+        },
+        {
+          "title": "딥시크 V4.1 플래시-1214 — 컴퓨터 조작·코딩 개선",
+          "summary": "여러 도구를 쓰는 작업이 더 빨라졌고 API 가격은 그대로다. 허깅페이스에도 공개됐다.",
+          "source": "Hugging Face (DeepSeek)",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "코스피 2.36% 급락한 5,010.04 마감",
+          "summary": "장중 4,900선까지 밀렸다가 저가 매수로 낙폭을 줄였다. 외국인은 2조 8천억 원 넘게 순매도해 8거래일 연속 팔았다.",
+          "source": "중앙이코노미뉴스",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=571258"
+        },
+        {
+          "title": "원/달러 1,344.4원으로 22.1원 급등, 오라클 실적이 AI 투자 회수 우려 자극",
+          "summary": "오라클은 매출이 예상을 웃돌았지만 설비투자 증가와 잉여현금흐름 적자로 AI 데이터센터 투자 부담이 다시 부각됐다.",
+          "source": "서울신문",
+          "url": "https://www.seoul.co.kr/news/economy/securities/2026/12/15/20261215500167"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "클링 4.5 초안 모드",
+          "summary": "저렴한 초안으로 먼저 확인한 뒤 최종본만 고화질로 뽑는 흐름이다.",
+          "source": "Kling 4.5 Preview 보도",
+          "url": "https://technode.com/2026/12/15/kling-launches-4-5-preview-with-45-second-videos-and-lower-cost-draft-mode/",
+          "tip": "메뉴·상품 사진 한 장으로 먼저 저화질 초안을 3~4개 만들어 가장 마음에 드는 하나만 고화질로 뽑으세요. 숏폼 광고 제작비와 시간을 줄일 수 있습니다."
+        },
+        {
+          "title": "일레븐랩스 더빙으로 외국어 홍보 영상",
+          "summary": "한 번 만든 영상을 사장님 목소리 느낌 그대로 여러 언어로 바꿀 수 있다.",
+          "source": "ElevenLabs",
+          "url": "https://elevenlabs.io/blog/eleven-dubbing-v2-5",
+          "tip": "가게 소개·제품 사용법 영상을 영어·일본어·중국어로 더빙해 인스타 릴스와 구글 지도·해외 구매 페이지에 올려 보세요. 외국인 손님과 해외 주문 문의 대응에 도움이 됩니다."
+        },
+        {
+          "title": "스카이다이브로 반복 PC 업무 맡기기",
+          "summary": "음성으로 맥을 직접 조작하며, 사람이 언제든 끼어들 수 있다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+          "tip": "맥 사용자라면 매일 하는 주문서 정리, 후기 모으기, 게시글 올리기 같은 단순 작업을 말로 시켜 보세요. 처음엔 결제·삭제 같은 민감한 작업은 빼고 직접 확인하면서 쓰는 것이 안전합니다."
+        }
+      ]
+    }
+  ]
+}
