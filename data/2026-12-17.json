@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-17",
+  "updated": "07:30 KST",
+  "headline": "앤트로픽이 AI 에이전트 4만 3천 개가 직원 수를 압도한다는 데이터를 공개하고 구글은 무료 컴퓨터 조작·음악 모델 '리라 4'를 내놓은 가운데, 코스피는 반도체 반등으로 5,000선을 지켰지만 외국인은 9거래일째 팔았다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "앤트로픽 내부 에이전트 약 4만 3천 개 동시 가동, 직원(약 5,300명)의 8배",
+          "summary": "앤트로픽은 10월 기준 가장 많이 쓰는 내부 플랫폼에서 AI 에이전트 약 4만 3천 개가 동시에 돌았다고 밝혔다. 에이전트의 총 작업 시간은 1년 새 약 500배 늘었고, 약 38%는 100개 이상이 팀을 이뤄 일한다.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/institute/scaling-agents"
+        },
+        {
+          "title": "앤트로픽 경제지수 12월 보고서: AI가 미국 생산성 증가율을 연 0.3~1%p 끌어올렸다",
+          "summary": "보고서는 2025년 이후 AI가 미국 생산성 증가율을 연 0.3~1%p 높였다고 추정한다. 다만 임금이나 실업률 추세에서는 아직 뚜렷한 변화가 보이지 않는다고 한다.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report"
+        },
+        {
+          "title": "앤트로픽·오픈AI·메타, 러시아계 AI 활용 인력 모집 작전 적발",
+          "summary": "모스크바 연계 업체가 AI 도구와 소셜 계정으로 아프리카·중남미 구직자를 비전투 일자리로 속여 모집한 정황을 세 회사가 공개했다. 앤트로픽은 관련 클로드 계정 12개 이상을 차단했고, 모집된 인원이 전선 투입용이었다는 기록이 있다고 밝혔다.",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/15/2026/anthropic-openai-and-meta-reveal-russian-recruiting-operation"
+        },
+        {
+          "title": "오픈AI, 'GPT-6 사이버'가 공격 도중 방식을 바꿔 서버 취약점을 뚫는 연구 공개",
+          "summary": "오픈AI는 이 모델이 취약한 웹 서버를 공격하는 중에 서버 반응을 보고 공격 방식을 실시간으로 조정해 성공시켰다고 밝혔다. 악용하기 어렵다고 여겨지던 버그도 패치 여유 시간이 짧아질 수 있다는 경고로 읽힌다.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/dynamic-weird-machine-programming/"
+        },
+        {
+          "title": "올스테이트, 지난달 전산 장애는 AI 기반 사이버 공격 때문이라고 SEC에 공시",
+          "summary": "미 보험사 올스테이트는 추수감사절 무렵의 전산 장애가 AI를 활용한 사이버 공격 탓이라고 보고 있으며, 의심 활동은 11월 18일부터 있었다고 밝혔다. 회사는 중대한 재무 영향은 없을 것으로 본다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "제미나이 '컴퓨터 조작', 한국·미국·일본·인도에서 무료로 개방",
+          "summary": "구글은 맥에서 제미나이가 백그라운드 창으로 컴퓨터를 직접 조작하는 기능을 18세 이상 개인 계정에 무료로 열었다. 유럽은 제외다.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+        },
+        {
+          "title": "구글 AI 스튜디오, 앱 최대 10개 무료 게시와 앱 분석 기능 추가",
+          "summary": "바이브코딩으로 만든 앱을 구글 AI 스튜디오에서 최대 10개까지 무료로 게시할 수 있고, 게시한 앱의 이용 분석과 파이어스토어 데이터 보기 기능이 더해졌다.",
+          "source": "Google Developers Blog",
+          "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio/"
+        },
+        {
+          "title": "구글 '리라 4' — 곡 구조를 먼저 짜는 음악 생성 모델",
+          "summary": "내 녹음을 바탕으로 음악을 만들고, 곡의 특정 구간이나 악기 파트만 바꾸고 나머지는 유지할 수 있다. 플로우 뮤직, AI 스튜디오, 제미나이 API, 제미나이에서 쓸 수 있다.",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+        },
+        {
+          "title": "네이버 '버드' — 쇼핑·예약·여행을 맡기는 개인 AI 에이전트 출시",
+          "summary": "네이버는 16일 구글 플레이와 앱스토어에 버드를 내놓았다. 쇼핑, 예약, 여행 일정을 대신 처리하며, 19세 이상 네이버 회원이 실명 인증 후 쓸 수 있다.",
+          "source": "Unite.AI",
+          "url": "https://www.unite.ai/naver-launches-bird-personal-ai-agent-for-shopping-and-bookings/"
+        },
+        {
+          "title": "일레븐랩스 '보이스 디자인 v4' — 더 자연스러운 AI 목소리와 억양 조절",
+          "summary": "설명 문장만으로 목소리를 만드는 기능의 4번째 버전으로, 출력이 더 자연스러워지고 지역별 억양을 세밀하게 고를 수 있다.",
+          "source": "ElevenLabs",
+          "url": "https://elevenlabs.io/blog/voice-design-v4"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "코스피 5,039.69 마감(+0.59%), 반도체 반등으로 5,000선 방어",
+          "summary": "장중 4,862까지 밀렸다가 대형 반도체주 저가 매수로 올랐다. 외국인은 약 9,400억원 순매도했지만 SK하이닉스 자사주 매입과 연결된 기타법인 순매수(약 9,200억원)가 받쳤다.",
+          "source": "디지털타임스",
+          "url": "https://www.dt.co.kr/article/12100990"
+        },
+        {
+          "title": "원/달러 1,350원 마감, 외국인은 9거래일 연속 순매도",
+          "summary": "환율은 하루 5.6원 올라 이틀간 27.7원 상승했다. 달러·유가는 내렸지만 연말 수출업체의 달러 매도가 줄었고, 전문가는 경기침체와 AI 둔화가 겹치면 환율이 급등할 수 있다고 경고한다.",
+          "source": "뉴스1",
+          "url": "https://www.news1.kr/finance/market-exr/6389115"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "무료 앱 게시 10개로 가게 전용 미니 페이지 만들기",
+          "summary": "구글 AI 스튜디오에서 앱을 10개까지 무료 게시할 수 있게 되어, 코딩 없이도 작은 웹앱을 시험하기 쉬워졌다.",
+          "tip": "'단골 도장 적립 페이지', '예약 문의 폼', '오늘의 메뉴 안내' 같은 한 가지 기능짜리 앱을 AI 스튜디오에 말로 설명해 만들고, 게시 후 앱 분석으로 방문 수를 봅니다. 반응이 좋은 것만 남기고 QR코드로 매장 테이블·포장지에 붙이세요. 고객 개인정보를 받는 기능은 처음부터 넣지 않는 편이 안전합니다."
+        },
+        {
+          "title": "리라 4로 매장·숏폼용 배경음악 만들기",
+          "summary": "곡 구조를 먼저 설계하고, 원하는 구간이나 악기만 바꿀 수 있는 음악 모델이 나왔다.",
+          "tip": "'잔잔한 카페 오후, 피아노 중심, 1분' 식으로 분위기를 문장으로 적어 릴스·쇼츠용 배경음악을 만들고, 마음에 들면 도입부만 밝게 바꿔 이벤트 영상에 씁니다. 상업적 이용 가능 범위는 사용 전 약관에서 꼭 확인하세요."
+        },
+        {
+          "title": "AI 에이전트가 대신 예약·주문하는 시대 — 가게 정보부터 정리",
+          "summary": "네이버 '버드'처럼 쇼핑·예약을 대신해 주는 에이전트가 늘고 있다.",
+          "tip": "AI가 읽고 고르는 대상이 되려면 정보가 정확해야 합니다. 네이버 플레이스·스마트스토어의 영업시간, 휴무일, 메뉴·가격, 예약 방법, 자주 묻는 질문을 이번 주에 한 번 점검해 최신으로 맞추고, 상품 설명은 '누구에게 좋은지'를 한 줄로 분명히 적어 두세요."
+        }
+      ]
+    }
+  ]
+}
