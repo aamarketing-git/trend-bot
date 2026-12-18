@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-19",
+  "updated": "07:30 KST",
+  "headline": "구글이 속도·가격을 앞세운 '제미나이 헬륨'을 전면 공개하고 텐센트·수노·메타가 저렴한 이미지·음악·음성 도구를 내놓은 가운데, 미국 연준은 금리를 0.25%p 올렸다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "앤트로픽 '클로드 컨적처스' — AI가 찾은 생물학 후보 발견 270건 공개",
+          "summary": "클로드 에이전트 수천 개가 약 두 달간 공개 DNA·단백질 데이터를 분석해 만든 후보 발견 카탈로그입니다. 사람 과학자가 270건을 골랐고, 채택된 프로젝트에는 초기 현금 12만 달러와 클로드 크레딧 10만 달러가 지원될 수 있습니다.",
+          "source": "Anthropic",
+          "url": "https://www.anthropic.com/conjectures"
+        },
+        {
+          "title": "앤트로픽, 엔비디아 칩 구매용 170억 달러 대출 협상 중",
+          "summary": "월가 대출 기관과 칩 구매 자금 약 170억 달러를 빌리는 협의가 진행 중이라는 보도입니다. 오픈AI도 은행 자금 조달에 어려움을 겪는다는 보도가 이어져 AI 투자 자금 조달이 빡빡해지는 흐름입니다.",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/17/2026/anthropics-17b-chip-deal-takes-shape"
+        },
+        {
+          "title": "오픈AI 첫 공익법인 영향 보고서 — 주간 이용자 12억 명 이상",
+          "summary": "180개 국가·지역에서 주간 이용자가 12억 명을 넘고, 90% 이상이 무료 제품을 쓴다고 밝혔습니다.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/pbc-impact-report-2026/"
+        },
+        {
+          "title": "GPT-6.3 아스트라, 손가락 움직임 영상으로 아이폰 비밀번호 일부 추정",
+          "summary": "작은 규모 실험에서 영상 속 엄지 움직임만으로 일부 비밀번호를 맞혔다는 보도입니다. 다른 매체의 독립 테스트에서는 결과가 엇갈려, 영상 이해 AI의 개인정보 위험이 화두가 됐습니다.",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/17/openais-gpt-63-astra-guesses-iphone-pins-from-videos-of-thumb-movements/5317387"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "구글 '제미나이 헬륨' 전면 공개 — 초당 251토큰, 무료 API 구간 포함",
+          "summary": "기존 제미나이 4 하이드로젠을 대체하는 실행용 모델로, 가격은 100만 토큰당 입력 1.5달러·출력 7.5달러로 같습니다. 구글은 기본 설정에서 출력 토큰을 40% 넘게 덜 쓰면서 비슷한 성능을 낸다고 밝혔습니다. 제미나이 앱, AI 스튜디오, API에서 쓸 수 있습니다.",
+          "source": "VentureBeat",
+          "url": "https://venturebeat.com/technology/google-launches-new-faster-more-capable-low-end-ai-model-gemini-helium-at-1-50-7-50-and-251-tokens-per-second"
+        },
+        {
+          "title": "미스트랄 5 나노·플래시 미리보기 — 내려받아 쓰는 오픈 가중치",
+          "summary": "나노는 950억 개 매개변수 중 요청마다 70억 개만 써서 GPU 한 장에서 돕니다. 엔비디아와 함께 공개했으며 미리보기 단계입니다.",
+          "source": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
+          "title": "텐센트 'Hy Image 3.5' — 2K 이미지 장당 약 0.03달러",
+          "summary": "참고 이미지를 최대 5장까지 받고 수정 과정에서도 맥락을 유지하는 이미지 생성 모델로, 텐센트 클라우드로 제공됩니다.",
+          "source": "TechNode",
+          "url": "https://technode.com/2026/12/17/tencent-launches-hy-image-3-5-with-2k-image-generation-at-0-03-per-image/"
+        },
+        {
+          "title": "수노 '스핀' — 프롬프트 없이 악기·템포·스타일을 골라 음악 리믹스",
+          "summary": "빈 입력창 대신 조작 버튼으로 악기, 속도, 스타일, 가사를 바꾸며 거의 실시간으로 미리 들어볼 수 있습니다.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/"
+        },
+        {
+          "title": "메타 '뮤즈 리얼타임 보이스' — 에이전트용 음성 인터페이스, 분당 0.02달러",
+          "summary": "200개 이상의 목소리와 11개 언어를 지원하고, 어려운 작업은 사용자의 에이전트에 넘깁니다. 추론 비용은 별도입니다.",
+          "source": "Meta",
+          "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "미 연준, 기준금리 0.25%p 인상 — 4.00~4.25%",
+          "summary": "16일 FOMC가 만장일치로 올렸고, 내년 말 중앙값 전망은 4.625%로 추가 인상 두 번 수준입니다. 고금리·고환율 부담이 길어질 수 있습니다. (국내 증시는 토요일이라 휴장)",
+          "source": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+        },
+        {
+          "title": "중국 10월 소매판매 0.4% 증가에 그쳐 내수 부진",
+          "summary": "소매판매 +0.4%, 산업생산 +4.8%, 고정자산투자 -8.1%(누적)로 지표가 모두 예상을 밑돌았습니다.",
+          "source": "Newsquawk",
+          "url": "https://www.newsquawk.com/headlines/week-in-focus---14-18th-dec-2026-highlights-include-ecb-boe-boj-us-ppi-us-retail-sales-china-activity-data-and-japanese-inflation"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "장당 약 40원 이미지로 상품·메뉴 사진 변형 만들기",
+          "summary": "텐센트 Hy Image 3.5처럼 참고 이미지를 여러 장 받는 저가 모델이 늘고 있습니다.",
+          "tip": "실제 상품 사진 3~5장을 참고 이미지로 넣고 계절 배경·포장 시안만 바꿔 SNS 게시물용 변형안을 한 번에 만드세요. 실제 상품과 다르게 보이지 않도록 최종 이미지는 반드시 직접 확인하고, 상업 이용 약관과 지역 제공 여부를 먼저 확인하세요."
+        },
+        {
+          "title": "수노 스핀으로 매장·숏폼 배경음악 후보 고르기",
+          "summary": "프롬프트 없이 악기와 템포만 골라 음악을 바꿔 볼 수 있습니다.",
+          "tip": "카페는 '어쿠스틱 기타·느린 템포', 분식집은 '경쾌한 팝'처럼 매장 분위기에 맞춰 15초 숏폼용 곡을 3개 만들어 비교해 보세요. 유료 광고·매장 재생에 쓸 수 있는 요금제인지 이용 약관을 꼭 확인하세요."
+        },
+        {
+          "title": "제미나이 헬륨으로 후기 답글·공지 초안 자동화",
+          "summary": "빠르고 저렴한 모델에 무료 API 구간까지 있어 반복 글쓰기 자동화 비용이 낮아졌습니다.",
+          "tip": "자주 받는 후기 유형(칭찬·배송 지연·재방문)별로 우리 가게 말투 예시를 2~3개씩 넣은 뒤 초안을 만들게 하고, 사장님이 한 번 읽고 게시하세요. 고객 개인정보는 넣지 마세요."
+        }
+      ]
+    }
+  ]
+}
