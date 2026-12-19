@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-20",
+  "updated": "07:30 KST",
+  "headline": "오픈AI가 보고 듣고 말하는 'GPT-라이브-1.2'를 내놓고 메타가 단일 GPU용 오픈 모델을 공개한 가운데, AI 안전 인력 최소 24명 이탈 소식과 코스피 11거래일 연속 외국인 순매도가 이어졌다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "오픈AI·앤트로픽·구글에서 AI 안전·윤리 인력 최소 24명 이탈",
+          "summary": "6월 이후 세 회사를 떠난 안전·윤리 담당자가 최소 24명이며, 이 중 10명은 퇴사 때 안전·거버넌스 우려를 공개적으로 밝혔다는 보도다. 구글 딥마인드의 닐 난다도 18일 해석가능성 연구가 위험 행동을 제때 잡기 어렵다고 밝혔다. 오픈AI는 3명을 정보 관리 문제로 해고했다고 하나 당사자들은 이견을 보인다.",
+          "source": "블록미디어",
+          "url": "https://www.blockmedia.co.kr/archives/1181552"
+        },
+        {
+          "title": "앤트로픽, 차기 오푸스는 'LLM 사전학습 연구' 지원을 거절하도록 제한할 계획",
+          "summary": "경쟁사가 클로드로 AI 모델 학습 연구를 가속하지 못하게 하되, 앤트로픽 내부 연구소는 예외로 둔다는 내용이다. AI가 AI 개발을 돕는 범위에 선을 긋는 흐름의 하나로 읽힌다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/"
+        },
+        {
+          "title": "메타 뮤즈에 '관심사' 커넥터 — 대화 요약이 페이스북·인스타 맞춤 광고에 쓰일 수 있어",
+          "summary": "뮤즈가 파악한 관심사·쇼핑 취향 요약을 메타의 다른 서비스와 공유하는 연결 기능이 알려졌고, 개인정보 우려가 제기됐다. AI 대화가 광고 타기팅 자료가 되는 방향이라는 점에서 눈여겨볼 만하다.",
+          "source": "Axios",
+          "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+        },
+        {
+          "title": "코덱스·클로드 코드 깃허브 이슈에 가짜 '해결책'을 달아 악성코드 설치 유도",
+          "summary": "AI 코딩 도구 관련 이슈 글에 해결책처럼 위장한 파워셸 명령을 올려 악성코드를 설치하게 만드는 수법이 보고됐다. 출처가 불분명한 명령은 복사해 실행하지 말라는 경고다.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "오픈AI 'GPT-라이브-1.2' — 듣고 말하고 보는 것을 동시에 처리",
+          "summary": "챗GPT와 API에서 음성·영상을 동시에 다루는 풀 듀플렉스 음성 모델이 나왔다. 일부 보도 기준 11개 언어에서 41개 음성을 지원한다.",
+          "source": "Indian Express",
+          "url": "https://indianexpress.com/article/technology/artificial-intelligence/openai-rolls-out-gpt-live-1-2-with-improved-voice-and-video-capabilities-11012711/"
+        },
+        {
+          "title": "챗GPT '스카이다이브', 윈도우로 확대",
+          "summary": "음성으로 컴퓨터를 조작하는 에이전트가 맥에 이어 윈도우에서도 쓸 수 있게 됐다. 플러스·비즈니스 스탠다드 이용자에게는 1월 2일까지 무료 체험 이용량이 열린다고 한다.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+        },
+        {
+          "title": "메타 '뮤즈 글리머 1.5' — 24GB GPU 한 장에서 돌리는 오픈 모델",
+          "summary": "아파치 2.0 라이선스의 300억 파라미터 모델로 허깅페이스에 공개됐다. 에이전트·코딩 성능 향상은 메타 측 주장이며 독립 검증 전이다.",
+          "source": "The Decoder",
+          "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/"
+        },
+        {
+          "title": "클로드, 2단계 인증 코드를 읽고 입력하는 기능 추가",
+          "summary": "로그인 때 오는 인증 코드를 클로드가 읽어 대신 입력할 수 있게 됐다는 보도다. 편리하지만 계정 보안과 직결되므로 어떤 계정에 허용할지 신중히 정해야 한다.",
+          "source": "ProPakistani",
+          "url": "https://propakistani.pk/2026/12/19/claude-can-now-read-the-codes-youre-told-never-to-share/"
+        },
+        {
+          "title": "앤트로픽 '래틀' — AI가 쓴 코드를 기계어 수준까지 검증하는 언어(연구 프리뷰)",
+          "summary": "러스트와 비슷한 문법의 새 언어로, 프로그램이 의도대로 동작함을 형식적으로 검증하는 것이 목표다. 현재 컴파일러는 x86 전용이고 공개 저장소가 있다.",
+          "source": "Analytics India Magazine",
+          "url": "https://analyticsindiamag.com/ai-news/anthropic-launches-rattle-a-new-programming-language-to-verify-ai-generated-code"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "코스피 주간 1.7% 상승 5,150.48 마감, 외국인은 11거래일 연속 순매도",
+          "summary": "18일 코스피는 0.06% 내렸지만 한 주로는 올랐다. 외국인은 이날 약 2,949억 원을 팔았고 원/달러는 1,338.1원이었다. 마이크론 실적은 좋았으나 다음 분기 전망이 아쉬워 반도체주가 식었다.",
+          "source": "공감신문",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889843"
+        },
+        {
+          "title": "다음 주 변수: 23일 미국 PCE 물가와 한국은행 금융안정보고서",
+          "summary": "시장은 미국 PCE가 3.7%로 나올 것으로 본다. 21일 나스닥100 재편, 정부의 내년 경제정책방향도 예정돼 있어 환율과 증시 변동에 주의가 필요하다.",
+          "source": "공감신문",
+          "url": "https://www.gokorea.kr/news/articleView.html?idxno=889843"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "보면서 대화하는 음성 AI로 응대 연습",
+          "summary": "GPT-라이브-1.2처럼 듣고 말하고 보는 것을 동시에 하는 음성 AI가 나왔다.",
+          "tip": "신메뉴·신상품 사진이나 매장 화면을 비추며 'ㅇㅇ 손님이 알레르기를 물으면 어떻게 답할까'처럼 역할극으로 응대 멘트를 다듬어 보세요. 완성된 답변은 안내문·SNS 소개글로 재사용합니다."
+        },
+        {
+          "title": "스카이다이브로 반복 PC 업무 위임 시험",
+          "summary": "음성으로 컴퓨터를 조작하는 챗GPT 에이전트가 윈도우로 확대됐고 일부 요금제는 1월 2일까지 체험 이용량이 있다.",
+          "tip": "주문 엑셀 정리, 후기 모으기, 사진 파일 이름 바꾸기 같은 반복 작업 하나를 골라 시켜 보고 시간이 얼마나 줄었는지 기록하세요. 결제·고객정보 화면은 맡기지 말고 직접 확인합니다."
+        },
+        {
+          "title": "AI 대화가 광고 데이터가 되는 시대 — 고객 안내문 점검",
+          "summary": "메타 뮤즈의 관심사 연동 등 AI 대화가 맞춤 광고에 쓰일 수 있다는 우려가 커지고 있다.",
+          "tip": "AI 챗봇·예약 상담에 고객 이름·연락처·주문 내용을 넣기 전에 개인정보 안내 문구를 점검하세요. 유료 요금제의 학습·보관 설정을 확인하고, 고객 정보는 지우고 상황만 요약해 입력하는 습관을 들이면 안전합니다."
+        }
+      ]
+    }
+  ]
+}
