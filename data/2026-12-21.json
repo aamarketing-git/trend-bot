@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-21",
+  "updated": "07:30 KST",
+  "headline": "세일즈포스가 클로드 연동을 마케팅·커머스로 넓히고 싱킹머신스·프라임인텔렉트 등 새 AI가 나온 가운데, AI 검색에서 클릭 없이 끝나는 검색이 65%로 늘어 가게 정보 관리의 중요성이 커졌다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "세일즈포스, 클로드 연동을 마케팅·커머스·매출 운영으로 확대",
+          "summary": "세일즈포스가 앤트로픽 클로드 연동을 영업 외 마케팅, 커머스, 매출 운영 업무까지 넓혀 팀·엔터프라이즈 고객에게 정식 제공한다고 밝혔다.",
+          "source": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
+        },
+        {
+          "title": "유사웹: 미국 검색의 약 65%가 외부 클릭 없이 끝났다",
+          "summary": "유사웹 분석에 따르면 2026년 미국 검색의 약 65%가 검색 결과 안에서 끝나 웹사이트로 이동하지 않았다. AI 답변이 늘면서 검색 노출과 방문이 분리되는 흐름이다.",
+          "source": "Search Engine Land",
+          "url": "https://searchengineland.com/us-searches-end-without-click-2026-report-504258"
+        },
+        {
+          "title": "구글 AI 답변이 가장 많이 인용하는 곳은 유튜브, 조회수 1만 미만 영상도 많아",
+          "summary": "프로파운드 조사에서 유튜브가 AI 개요·AI 모드에서 가장 많이 인용되는 도메인이었고, 인용된 영상 상당수가 조회수 1만 회 미만이었다.",
+          "source": "Search Engine Land",
+          "url": "https://searchengineland.com/youtube-videos-cited-google-ai-views-report-504290"
+        },
+        {
+          "title": "빙, 2027년 2월 1일부터 AI 학습·답변 인용 거부 설정 적용",
+          "summary": "마이크로소프트 빙이 웹사이트의 AI 학습·그라운딩 선호 설정을 2027년 2월 1일부터 존중한다. 거부하면 AI 답변에서 브랜드 노출이 줄 수 있다는 경고가 함께 나왔다.",
+          "source": "PPC Land",
+          "url": "https://ppc.land/bings-ai-answer-opt-outs-take-effect-february-1-at-a-visibility-cost/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "싱킹머신스랩 '잉클링 인터랙션' 미리보기",
+          "summary": "사용자가 보고 말하고 하는 행동을 실시간으로 따라가며, 대화를 이어가는 동안 도구 작업을 백그라운드로 처리하는 상호작용 모델의 체험용 놀이터가 열렸다.",
+          "source": "Thinking Machines Lab",
+          "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+        },
+        {
+          "title": "프라임인텔렉트 'INTELLECT-4' 가중치 공개",
+          "summary": "총 2,840억 개 파라미터(활성 130억), 100만 토큰 문맥의 MoE 모델로 장시간 에이전트 작업에 맞춰 후속 학습했고 가중치를 공개했다.",
+          "source": "Prime Intellect",
+          "url": "https://www.primeintellect.ai/blog/intellect-4"
+        },
+        {
+          "title": "엔비디아 '네모트론-랩스 캐스케이드-3'",
+          "summary": "에이전트형 코딩을 겨냥한 300억 파라미터(활성 30억) 오픈 MoE 모델이다.",
+          "source": "NVIDIA Research",
+          "url": "https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"
+        },
+        {
+          "title": "플로라 '아이비' 에이전트 — 기존 디자인 앱에서 편집",
+          "summary": "포토샵과 피그마 안에서 작업을 조율해 수정 가능한 파일로 돌려주는 크리에이티브 에이전트가 소개됐다.",
+          "source": "Wired",
+          "url": "https://www.wired.com/story/flora-ai-ivy-agent/"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "코스피 5,150선 약보합, 원/달러는 4거래일 만에 1,340원 아래",
+          "summary": "18일 코스피는 장중 5,200을 넘었다가 0.06% 내린 5,150.48에 마감했고 원/달러 환율은 1,338.1원으로 6.7원 내렸다. 반도체가 주춤한 사이 자동차·조선·건설이 지수를 받쳤다.",
+          "source": "MTN",
+          "url": "https://news.mtn.co.kr/article/2026121816012076604"
+        },
+        {
+          "title": "외국인 11거래일 연속 순매도, 연말까지 관망 전망",
+          "summary": "외국인 순매도는 6월~7월 이후 가장 긴 흐름이다. 마이크론 실적 발표 뒤 시간외 약세가 반도체 매수세를 눌렀고 연말까지 관망세가 이어질 것이라는 증권사 전망이 나왔다.",
+          "source": "SBS Biz",
+          "url": "https://biz.sbs.co.kr/article/20000353817"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "클릭 없는 검색 시대, 가게 정보를 검색창 안에서 완결하기",
+          "summary": "검색 65%가 클릭 없이 끝나므로 블로그 유입보다 검색 결과 안에서 정보가 보이는 것이 중요해졌다.",
+          "tip": "네이버 플레이스·구글 비즈니스 프로필의 영업시간, 메뉴·가격, 대표 사진, 최근 소식을 이번 주 안에 한 번에 점검하세요. 매주 새 사진 1장과 소식 1건을 올리는 루틴을 만들면 검색 결과 안에서 바로 신뢰를 줄 수 있습니다."
+        },
+        {
+          "title": "조회수 작은 유튜브 영상도 AI 답변에 인용된다",
+          "summary": "AI 답변이 인용하는 영상 상당수가 조회수 1만 회 미만이라 소규모 계정에도 기회가 있다.",
+          "tip": "'동네 이름 + 메뉴 추천', '사용법', '자주 묻는 질문' 같은 질문형 제목으로 30~60초 쇼츠를 만들어 보세요. 설명란에 가게 위치·예약 방법을 글자로 적어 두면 AI가 읽고 인용하기 쉽습니다."
+        },
+        {
+          "title": "빙 AI 인용 거부 설정 — 우리 가게 사이트는 열어 두기",
+          "summary": "2027년 2월부터 빙이 AI 인용 거부 설정을 반영하며 거부하면 AI 답변 노출이 줄 수 있다.",
+          "tip": "자사 쇼핑몰이나 홈페이지를 운영한다면 개발자·호스팅 업체에 noarchive 같은 AI 차단 설정이 걸려 있는지 확인하세요. 노출이 목적인 매장·상품 페이지는 열어 두고 가격표·내부 자료만 막는 식으로 나누는 것이 안전합니다."
+        }
+      ]
+    }
+  ]
+}
