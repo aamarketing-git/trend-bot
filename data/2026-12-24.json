@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-24",
+  "updated": "07:30 KST",
+  "headline": "오픈AI·구글이 AI 에이전트 안전장치를 강화하고 아마존이 메신저 속 AI 쇼핑 추천을 열어 가게 정보를 대화로 답하는 시대가 가까워진 가운데, 미국 11월 PCE 물가는 3.8%로 예상보다 높았다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "오픈AI·구글 딥마인드, AI 에이전트 감독 장치 도입",
+          "summary": "오픈AI는 추론이 들어가는 모든 연구 작업에 '안전 사례' 검토를 의무화하고 중앙 추적 시스템 '컨트롤 룸'을 쓴다고 밝혔다. 구글 딥마인드는 자율 AI 도구가 선을 넘지 않게 막는 '보안 감독 에이전트'를 배포하기 시작했다.",
+          "source": "Fox News 라이브 블로그",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        },
+        {
+          "title": "앤트로픽, 최신 모델 '14일 대기 기간' 마쳐",
+          "summary": "앤트로픽은 새 모델이 더 강력한 AI 개발을 돕기 전에 14일의 대기 기간을 두었고, 이 기간이 핵심 목표를 달성했다고 밝혔다. 해당 내용은 라이브 블로그 요약에 근거한 것이라 세부 수치는 원문 확인이 필요하다.",
+          "source": "Fox News 라이브 블로그",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        },
+        {
+          "title": "클로드 헌법 개정: 이상 행동 보고, 파괴적 작업 전 사람 확인",
+          "summary": "앤트로픽이 클로드의 행동 원칙(헌법)을 고쳐, 이상 행동을 감지하면 책임자에게 알리고 되돌리기 어려운 작업 전에는 사람 확인을 받도록 했다. 자동 점검에서 신모델은 11개 정렬 지표 중 10개에서 이전 모델과 같거나 나았다고 한다.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+        },
+        {
+          "title": "앤트로픽 주가, 나스닥 100 편입 직후 이틀 연속 하락",
+          "summary": "블룸버그 보도에 따르면 앤트로픽 주가는 22일 장중 9% 가까이 떨어져 이틀간 약 13% 하락했다. AI 관련주 전반의 부담이 겹친 흐름으로 전해졌다.",
+          "source": "Fox News 라이브 블로그(블룸버그 인용)",
+          "url": "https://www.foxnews.com/live-news/ai-news-anthropic-claude-models-safety-12-22-26"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "아마존 알렉사 쇼핑 추천, 'Instinct' 메신저 AI에 연동",
+          "summary": "아마존은 21일 개인 AI 비서 Instinct의 미국 이용자가 아이메시지·RCS 대화에서 알렉사 쇼핑 추천을 받을 수 있게 했다고 밝혔다. 아마존 계정 연결 없이 추천을 볼 수 있고, 결제는 링크를 따라 아마존에서 진행된다. 아마존의 쇼핑 MCP(AI 간 연결 규약)를 통해 AI끼리 대화하는 방식이다.",
+          "source": "Amazon 공식 블로그",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+        },
+        {
+          "title": "오픈AI 'ChatGPT for Marketing' 공개",
+          "summary": "오픈AI가 마케팅 부서를 겨냥한 'ChatGPT for Marketing'을 내놓았다. 애드위크와 미디어포스트 등이 보도했으며, 요금과 세부 기능은 확인하지 못해 이 항목은 출시 사실만 적는다.",
+          "source": "Adweek",
+          "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "미국 11월 PCE 물가 3.8%, 예상(3.7%) 웃돌아",
+          "summary": "헤드라인 PCE는 전년 대비 3.8%, 근원 PCE는 3.4%로 근원은 2023년 11월 이후 최고 수준이다. 시장은 내년 1월 연준의 추가 25bp 인상 확률을 약 85%로 보고 있으며, WTI는 이란 관련 발언 영향으로 3.6% 내린 81.29달러에 마감했다.",
+          "source": "investingLive",
+          "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-23-dec-it-s-a-wrap-pce-inflation-remains-elevated-but-ai-stocks-rebound-ahead-of-christmas/"
+        },
+        {
+          "title": "코스피 5,223.44 마감(+0.97%), 원/달러 1,338.9원",
+          "summary": "23일 코스피는 기관이 약 9,592억 원을 순매수하며 5,200선을 회복했다. 반도체에서 원전·건설·희토류로 순환매가 나타났고, PCE 발표 결과가 24일 이후 방향을 가를 변수로 꼽힌다.",
+          "source": "시사저널e",
+          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425984"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "메신저 속 AI가 상품을 골라주는 시대",
+          "summary": "아마존·Instinct 연동처럼 AI가 대화 안에서 예산·용도에 맞춰 상품을 추려 주는 흐름이 시작됐다.",
+          "tip": "가게 소개·메뉴·상품 설명을 '누가 언제 어떤 용도로 쓰나'를 기준으로 다시 써 두세요. 예: '2인 데이트용 3만 원대 코스', '선물용 2만 원 이하 세트'처럼 예산·상황·가격을 문장으로 적으면 AI 추천과 검색에 잡히기 쉽습니다.",
+          "source": "Amazon 공식 블로그",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+        },
+        {
+          "title": "AI에 일을 맡길 땐 '삭제·결제·발송 전 확인' 규칙",
+          "summary": "클로드 헌법 개정과 오픈AI·구글의 감독 장치 모두, 되돌리기 어려운 작업 전에 사람 확인을 넣는 방향이다.",
+          "tip": "AI 자동화(예약 문자, 후기 답글, 대량 DM)를 쓴다면 '고객에게 나가는 글·결제·삭제는 반드시 내가 승인 후 실행'으로 설정하세요. 초안은 AI가 쓰고 발송 버튼만 사람이 누르는 구조가 사고를 막습니다.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html"
+        },
+        {
+          "title": "마케팅 브리프 한 장으로 SNS 콘텐츠 일주일치 뽑기",
+          "summary": "오픈AI가 마케팅 전용 ChatGPT를 내놓는 등 AI를 캠페인 기획 단계에 쓰는 도구가 늘고 있다.",
+          "tip": "이번 달 후기·문의 내용을 모아 'AI에게 한 줄 요약 → 고객이 가장 궁금해하는 3가지 → 이를 주제로 인스타 릴스 대본 5개'를 시켜 보세요. 연말·신년 이벤트 문구까지 한 번에 뽑아 두면 연휴 동안 업로드가 끊기지 않습니다.",
+          "source": "Adweek",
+          "url": "https://www.adweek.com/media/with-chatgpt-for-marketing-openai-makes-a-direct-play-for-the-marketing-department/"
+        }
+      ]
+    }
+  ]
+}
