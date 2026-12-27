@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-28",
+  "updated": "07:30 KST",
+  "headline": "연말 AI 업계는 '싸고 빠른 모델·데스크톱 대행 에이전트'가 확산되고, 안전 규제·소송 공방이 커지는 한 주",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "오픈AI, 수학 난제 BSD 추측 일부 증명 주장",
+          "summary": "오픈AI가 12월 19일 타원곡선의 '랭크' 부분에 대한 896쪽 분량 논문을 공개했습니다. MIT 앤드루 서덜랜드 교수가 Lean 형식 검증을 통과했다고 밝혔고, 계수 부분은 아직 미해결입니다. (일자는 12/19~20 기준)",
+          "source": "Open Data Science(ODSC)",
+          "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
+        },
+        {
+          "title": "앤트로픽, 차기 오퍼스에서 LLM 사전학습 연구 지원 기본 차단",
+          "summary": "12월 18일 발표. 데이터·구조·최적화·스케일링 등 LLM 사전학습 관련 요청은 기본적으로 거절되고 이전 모델로 넘어갑니다. 경쟁사 견제 아니냐는 비판도 나왔습니다.",
+          "source": "Open Data Science(ODSC)",
+          "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
+        },
+        {
+          "title": "미국 4개 주 법무장관, AI 기업 9곳 상대 연방 소송",
+          "summary": "로드아일랜드·켄터키·뉴멕시코·뉴햄프셔가 앤트로픽·구글·메타·오픈AI 등을 상대로, 독립 검증 전까지 고위험 AI 학습·출시를 멈추라고 요청했습니다. 과실·공공 방해·아동 개인정보 위반을 주장합니다. (12/16)",
+          "source": "OPB",
+          "url": "https://opb.org/article/2026/12/16/states-sue-openai-meta-anthropic-and-chinese-ai-firms-over-safety"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "구글 '제미나이 헬륨' — 대량 처리용 저가 모델",
+          "summary": "입력 100만 토큰당 1.5달러, 출력 7.5달러, 문맥 100만 토큰. 구글은 상위 모델과 같은 지능 점수를 출력 토큰 40% 이상 적게 쓰고 낸다고 밝혔습니다. (12/18)",
+          "source": "Google 블로그",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+          "title": "오픈AI '스카이다이브' — ChatGPT가 데스크톱을 직접 조작",
+          "summary": "기존 컴퓨터 사용 기능보다 17배 빠르게 반응하며, OSWorld 2.1 평균 작업 시간이 약 11분에서 2분으로 줄었다고 합니다. 비즈니스 프리미엄·프로 사용자 대상(EEA·영국·스위스 제외), 윈도 지원은 12/18 추가.",
+          "source": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "title": "구글 '제미나이 티타늄' — 사이버 방어 전용 제한 공개 모델",
+          "summary": "검증된 파트너에게만 제공되며 가격은 입력 6달러·출력 30달러(100만 토큰당). 초기 테스터 5곳이 48시간 만에 미공개 취약점 100여 건을 찾았다고 구글이 밝혔습니다. (12/16)",
+          "source": "Google 블로그",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "미 10년물 금리 5% 안팎, 연준 의사록 30일 공개",
+          "summary": "연준이 12월 만장일치로 25bp 인상하고 내년 추가 인상을 시사한 가운데 미 10년물 수익률은 약 5.03%(12/24 기준)입니다. 30일 연준 의사록이 연말 변수입니다.",
+          "source": "Trading Economics",
+          "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+        },
+        {
+          "title": "이번 주 한국 12월 무역수지, 반도체 경기 가늠자",
+          "summary": "한국 12월 무역수지·산업생산·소매판매가 이번 주 발표 예정이며 글로벌 메모리 반도체 사이클을 읽는 지표로 꼽힙니다. 원/달러는 1,333원대(12/24 스냅샷)입니다. 미국 반도체 규제에 맞선 중국의 희토류 통제 강화 경고도 변수입니다.",
+          "source": "Trading Economics",
+          "url": "https://tradingeconomics.com/articles/12242026175241.htm"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "저가 대량 모델로 SNS 문구 한 번에 뽑기",
+          "summary": "헬륨처럼 토큰당 비용이 낮은 모델이 나오면서 반복적인 문구 생성 단가가 내려가고 있습니다.",
+          "tip": "메뉴·상품 20개의 인스타 캡션, 쇼핑몰 상세 문구, 해시태그를 표 한 장(상품명·특징·가격)으로 넣고 '톤 3가지 버전'을 한 번에 생성해 보세요. 사람이 고르고 다듬어 신년 프로모션에 쓰면 됩니다."
+        },
+        {
+          "title": "데스크톱 대행 에이전트로 반복 업무 줄이기",
+          "summary": "스카이다이브류 에이전트는 사람처럼 화면을 보고 클릭해 작업합니다.",
+          "tip": "주문 내역을 엑셀에 옮기거나 예약 현황을 정리하는 단순 반복 작업부터 맡겨 보세요. 결제·삭제·발송 단계는 반드시 사람이 확인하도록 규칙을 정하고, 처음엔 테스트 데이터로 연습합니다."
+        },
+        {
+          "title": "고금리·고환율 연말, 가격과 판촉 예산 점검",
+          "summary": "미국 금리가 높고 원/달러가 1,330원대여서 수입 원재료·포장재 부담이 이어집니다.",
+          "tip": "수입 원료 비중이 큰 메뉴·상품은 AI에게 원가표를 주고 '가격 인상 vs 세트 구성 변경' 시나리오를 비교시킨 뒤, 신년 이벤트는 할인보다 번들·증정 중심으로 짜 보세요."
+        }
+      ]
+    }
+  ]
+}
