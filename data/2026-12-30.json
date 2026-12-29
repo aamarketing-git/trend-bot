@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-30",
+  "updated": "07:30 KST",
+  "headline": "구글이 제미나이 4 개발 코드 유출을 인정하고 해커가 AI 중계 서버 마스터 키를 훔쳐 100만 달러 한도 키를 만든 가운데, 연준 의사록이 오늘 새벽 공개되고 신규 오픈 영상·음성 모델이 쏟아졌다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "구글, 제미나이 4 코드 일부 유출 확인",
+          "summary": "구글은 직원 계정 정보가 악용돼 12월 24~25일 테스트 환경에서 제미나이 4 관련 코드가 복사됐다고 밝혔다. 모델 자체가 조작된 정황은 없다는 입장이다.",
+          "source": "Google 블로그",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "title": "공격자, AI 중계 서버 LiteLLM 마스터 키 탈취해 100만 달러 한도 키 발급",
+          "summary": "React2Shell 취약점을 이용해 터키 기업의 LiteLLM 서버를 뚫고 마스터 키를 확보한 뒤, 예산 한도가 100만 달러인 새 키를 만들었다는 보안 매체 보도다.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html"
+        },
+        {
+          "title": "AI 업계 CEO 5명, 내년 2월 9일 미 하원 청문회 출석 합의",
+          "summary": "올트먼·아모데이·피차이·저커버그·머스크가 출석하기로 했다고 차기 하원 에너지상업위원장이 밝힌 것으로 전해졌다.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html"
+        },
+        {
+          "title": "오픈AI, 4분기 목표 미달·현금 소진 135억 달러 보도",
+          "summary": "파이낸셜타임스 보도에 따르면 오픈AI의 매출 성장세가 둔화해 4분기 목표에 못 미쳤고, 분기 현금 소진액은 135억 달러로 전해졌다.",
+          "source": "Financial Times(Yahoo Finance 전재)",
+          "url": "https://finance.yahoo.com/technology/ai/articles/openai-revenue-growth-slows-q4-054830540.html"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "샌드AI 'MAGI-2' 오픈 가중치 공개",
+          "summary": "전체 4,820억·활성 270억 파라미터 규모의 영상 생성 모델로, 음성까지 함께 만드는 모델이 12월 29일 가중치 형태로 공개됐다. 규모가 커 개인이 직접 돌리기보다 이를 올린 서비스가 나오길 기다리는 편이 현실적이다.",
+          "source": "Neurohive",
+          "url": "https://neurohive.io/en/news/magi-2-open-video-model-with-audio/"
+        },
+        {
+          "title": "앤트그룹 'LLaDA3.0-Live' 오픈소스 — 동시 송수신 음성 모델",
+          "summary": "말을 끊고 끼어들어도 자연스럽게 대화하는 전이중 음성 모델을 앤트그룹 inclusionAI가 오픈소스로 풀었다. 음성 상담·예약 봇에 쓰일 기반 기술이다.",
+          "source": "AI Weekly",
+          "url": "https://aiweekly.co/alerts/ants-inclusion-ai-open-sources-llada30-live-duplex-speech-llm"
+        },
+        {
+          "title": "버셀 AI 게이트웨이 '오토 라우팅' 공개 베타",
+          "summary": "모델 ID를 vercel/auto로 지정하면 요청 난이도에 맞춰 모델을 자동 배정하고, 라우팅 추가 요금은 없다. 자체 키(BYOK)는 아직 지원하지 않는다(12월 26일 기준, SIloadout 정리).",
+          "source": "Vercel 체인지로그",
+          "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "연준 12월 의사록 오늘 공개 — 1월 인상 확률 85% 선반영",
+          "summary": "한국시간 31일 새벽 4시(미 동부 30일 오후 2시)에 공개된다. 12월 9일 기준금리를 4.00~4.25%로 올렸고, 24일 기준 선물시장은 1월 추가 인상을 약 85%, 3월 인상을 약 61%로 반영했으며 미 10년물은 약 5.03%였다(2차 보도 기준).",
+          "source": "Kalkine",
+          "url": "https://kalkine.com/news/general-news/how-will-markets-read-the-fed-minutes-on-december-30-with-january-hike-odds-near-85"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "AI 키·계정 보안, 연말에 한 번 점검",
+          "summary": "AI 중계 서버 키 탈취 사례가 나왔고 구글도 직원 계정 악용으로 코드가 유출됐다.",
+          "tip": "챗봇·자동화에 쓰는 AI 서비스의 API 키를 목록으로 정리해 안 쓰는 키는 폐기하고, 사용 한도(월 예산)를 낮게 걸어 두세요. 키를 카톡·메일·공유 문서에 붙여 넣지 말고, 직원이 바뀌면 키도 바꾸세요."
+        },
+        {
+          "title": "문의 응대 AI는 '쉬운 질문은 싼 모델로' 나누기",
+          "summary": "자동 라우팅 기능이 등장해 질문 난이도에 따라 모델을 나눠 쓰는 방식이 쉬워지고 있다.",
+          "tip": "예약·영업시간·가격 같은 단순 문의는 가벼운 모델이 답하게 하고, 환불·클레임처럼 까다로운 문의만 사람에게 넘기세요. 월말에 AI 사용 비용 내역을 보고 어떤 문의가 비용을 쓰는지 한 번 확인해 보세요."
+        },
+        {
+          "title": "음성·영상 오픈 모델 확산 — 신년 숏폼은 '서비스형'으로 먼저 시안",
+          "summary": "오픈 영상·음성 모델이 연달아 공개되지만 대형 모델은 직접 돌리기 어렵다.",
+          "tip": "신년 프로모션 숏폼은 직접 설치하지 말고 이미 쓰는 영상 생성 서비스에서 5~10초 시안 3개를 먼저 뽑아 비교하세요. 가게 로고·가격·영업시간 자막은 사람이 넣어 오류를 막고, 음성 상담 봇은 도입 전 시험 통화로 끼어들기 반응부터 확인하세요."
+        }
+      ]
+    }
+  ]
+}
