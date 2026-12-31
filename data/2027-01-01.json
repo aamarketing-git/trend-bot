@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-01",
+  "updated": "07:30 KST",
+  "headline": "새해 첫날, 스페이스X의 클로드 출력 활용 의혹과 메타 AI 책임자 발언 논란이 AI 업계를 달구는 가운데 어도비 파이어플라이가 영상 생성·편집을 합치고 중국발 음성·멀티모달 오픈 모델이 이어졌으며, 연준 의사록은 추가 인상 지지가 우세했다",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "스페이스X, 클로드 출력으로 그록을 학습시켰다는 보도",
+          "summary": "뉴욕타임스는 스페이스X 엔지니어들이 1년 넘게 앤트로픽 클로드의 출력을 그록 학습에 활용했고 코딩 예시만 약 10만 건이라고 보도했다. 머스크는 X에서 규모가 과장됐다고 반박해 사실관계는 아직 다툼 중이다.",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/business/media-telecom/spacex-covertly-used-anthropic-ai-train-grok-new-york-times-reports-2026-12-30/"
+        },
+        {
+          "title": "메타 AI 책임자 알렉산드르 왕, 비공개 발언 녹취 논란 뒤 사과",
+          "summary": "NYT가 입수한 녹취에서 왕이 AI가 경제를 비게 만들 것이라는 취지로 말한 내용과 부적절한 표현이 알려지자 그는 사과했다. 빅테크 AI 수장의 공개 메시지 관리가 도마에 올랐다.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+        },
+        {
+          "title": "엔스케일, 앤트로픽용 웨스트버지니아 데이터센터 사업 일시 중단",
+          "summary": "자금 조달 문제로 네오클라우드 업체 엔스케일이 앤트로픽을 위한 웨스트버지니아 데이터센터 사업을 멈췄다고 보도됐다. AI 인프라 투자가 금융 환경에 민감해졌다는 신호다.",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+        },
+        {
+          "title": "미 정부 기관, AI 연구소 발견에 취약한 암호 방식 공개",
+          "summary": "미국 당국자들이 DSA와 구형 디피-헬만 그룹, 페어링 기반 암호가 최근 AI 연구소의 발견 앞에서 위험하다고 짚었다. 구형 암호 설정을 쓰는 서비스는 점검 대상이다.",
+          "source": "Nextgov",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "어도비 파이어플라이, 여러 모델 영상 생성과 클립 편집을 한곳에",
+          "summary": "파이어플라이가 여러 AI 영상 모델로 영상을 만들고 같은 곳에서 클립을 편집하는 기능을 묶었다. 생성과 후편집을 도구 이동 없이 이어갈 수 있다.",
+          "source": "ProVideo Coalition",
+          "url": "https://www.provideocoalition.com/adobe-firefly-ai-video-generator/"
+        },
+        {
+          "title": "오픈BMB 'MiniCPM-o 5.5' 오픈 가중치 공개",
+          "summary": "말하는 중에도 실시간 음성·영상을 처리하고 추론과 도구 호출까지 하는 완전 양방향 모델이다. 아파치 2.0 라이선스로 풀렸고 12월 23일 API 공개에 이은 조치다.",
+          "source": "OpenBMB (ai.info 경유)",
+          "url": "https://ai.info/news/openbmb-minicpm-o-5-5-open-weights"
+        },
+        {
+          "title": "알리바바 '큐웬-오디오-4' 음성 모델 3종",
+          "summary": "실시간 대화, 음성 합성, 음성 인식용 모델 세 종류를 한 계열로 공개했다. 음성 비서나 자동 안내를 만드는 쪽에서 선택지가 늘었다.",
+          "source": "Alibaba (ai.info 경유)",
+          "url": "https://ai.info/news/alibaba-qwen-audio-4-voice-model-family"
+        },
+        {
+          "title": "픽셀컷 배경 제거 v4와 API 가격 60% 인하",
+          "summary": "이미지 배경 제거 도구가 v4로 올라가고 API 요금이 60% 내려갔다. 상품 사진을 많이 처리하는 쇼핑몰에 비용 부담이 줄 전망이다.",
+          "source": "Pixelcut (ai.info 경유)",
+          "url": "https://ai.info/news/pixelcut-background-remover-v4-api-price-cut"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "연준 12월 의사록: 추가 인상 지지가 거의 전원",
+          "summary": "12월 8~9일 회의에서 금리를 4.00~4.25%로 올린 데 이어, 의사록 요약 제목은 거의 모든 위원이 추가 인상을 지지하고 일부는 0.5%p 인상도 언급했다고 전한다. 시장은 1월 26~27일 회의 인상 확률을 약 83%로 반영해 왔다.",
+          "source": "political.org",
+          "url": "https://political.org/2026/12/30/fed-minutes-almost-all-officials-see-more-rate-hikes-ahead-a-couple-open-to-bigger-moves/"
+        },
+        {
+          "title": "원/달러, 내년 상반기 1,200원대 가능성 vs 하반기 반등",
+          "summary": "12월 24일 종가는 1,335.4원이다. 수출업체 달러 매도와 외국인 자금 유입이 겹치면 일시적으로 1,200원대까지 내릴 수 있지만 하반기에는 경상흑자 증가세 둔화로 반등할 수 있다는 전망이다.",
+          "source": "뉴시스",
+          "url": "https://www.newsis.com/view/NISX20261224_0003923688"
+        },
+        {
+          "title": "내년 1분기 수출산업경기전망지수 101.7, 6분기 연속 기준선 상회",
+          "summary": "무역협회 조사에서 반도체 143.3, 무선통신기기 132.5, 선박 127.4가 높았고 자동차·부품은 62.8로 낮았다. 수출 애로 1위는 원자재 가격(19.1%)이다.",
+          "source": "머니투데이",
+          "url": "https://www.mt.co.kr/article/2026122710590219757"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "한 도구에서 영상 만들고 바로 다듬기",
+          "summary": "파이어플라이처럼 생성과 클립 편집이 합쳐지면 신년 홍보 영상 제작 단계가 줄어든다.",
+          "tip": "새해 이벤트용 15초 영상 시안을 3개 만들고, 같은 화면에서 길이와 장면 순서만 바꿔 인스타 릴스·쇼츠용으로 나눠 올려보세요. 가격·영업시간 같은 숫자는 마지막에 사람이 직접 확인하세요."
+        },
+        {
+          "title": "상품 사진 배경 제거 비용이 내려간다",
+          "summary": "배경 제거 API 요금이 60% 내려가 사진이 많은 쇼핑몰의 처리 비용 부담이 줄 수 있다.",
+          "tip": "스마트스토어·카페 메뉴 사진을 흰 배경이나 시즌 배경으로 한 번에 바꿔 신년 기획전 썸네일을 통일해 보세요. 먼저 사진 20장으로 품질과 요금을 시험한 뒤 전체 적용을 결정하세요."
+        },
+        {
+          "title": "오픈 음성 모델로 전화·예약 안내 실험",
+          "summary": "실시간 대화와 음성 인식 오픈 모델이 늘면서 음성 안내를 직접 시험해 볼 선택지가 넓어졌다.",
+          "tip": "자주 받는 질문(영업시간, 주차, 예약 방법) 10개를 정리해 음성 안내 시안을 만들어 보고, 결제·환불 같은 민감한 응대는 반드시 사람이 받도록 분리하세요. 상용화 전에는 지인 테스트로 오인식을 확인하세요."
+        }
+      ]
+    }
+  ]
+}
