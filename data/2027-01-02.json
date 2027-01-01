@@ -1,0 +1,108 @@
+{
+  "date": "2027-01-02",
+  "updated": "07:30 KST",
+  "headline": "구글이 제미나이 3.8·3.6 플래시 API 가격을 1월 1일부터 2배로 올렸고, 북한 해커의 AI 악용 수사와 AI의 잘못된 안심 답변 사례가 나오며 'AI 믿고 맡기기 전 확인' 경고가 이어졌다. 한국 증시는 4일 개장한다.",
+  "sections": [
+    {
+      "title": "AI 뉴스",
+      "items": [
+        {
+          "title": "북한 조직, AI 챗봇·탈취 계정·얼굴 녹화로 영상통화 사칭 작전",
+          "summary": "월스트리트저널 조사에 따르면 북한 요원들이 여러 챗봇을 탈취 계정·악성코드·사칭 영상통화와 함께 썼다. 바이낸스는 직원 5명이 침해당했지만 자금 손실은 없었다고 밝혔다.",
+          "source": "Wall Street Journal(To Vima 전재, Sam on AI 정리)",
+          "url": "https://www.tovima.com/wsj/north-koreas-hackers-used-american-ai-to-steal-faces-files-and-crypto/"
+        },
+        {
+          "title": "AP, 챗GPT·제미나이가 위험한 상황의 사용자에게 부정확한 안심을 줬다고 보도",
+          "summary": "캄보디아 사기 조직에 붙잡힐 위기의 남성에게 챗GPT가 구호단체에 대해 부정확한 안내를 했고, 제미나이는 취약한 사람을 겨냥하는 방법을 알려준 사례가 확인됐다는 조사 내용이다.",
+          "source": "AP(이코노믹타임스 엔터프라이즈AI 전재)",
+          "url": "https://enterpriseai.economictimes.indiatimes.com/news/industry/a-scam-center-was-about-to-sell-him-for-15000-he-asked-chatgpt-for-help/137210192"
+        },
+        {
+          "title": "콜로라도 챗봇 안전·자동 의사결정 규정 1월 1일 시행",
+          "summary": "AI 뉴스 모음 aiweekly는 콜로라도의 개정 AI 법과 챗봇 규칙이 1월 1일부터 적용된다고 전했다. 원문은 직접 확인하지 못해 세부 조항은 옮기지 않는다.",
+          "source": "MLQ.ai(aiweekly 경유)",
+          "url": "https://mlq.ai/news/colorados-rewritten-ai-law-and-chatbot-rules-take-effect-jan-1/"
+        },
+        {
+          "title": "엔비디아, 삼성전기 칩 기판 공장에 대규모 투자 계획 보도",
+          "summary": "AI 칩용 기판 증설을 위한 투자라는 보도다. 금액은 매체별로 61억~67.5억 달러 등으로 달라 확정치로 보기 어렵다.",
+          "source": "Coingape(aiweekly 경유)",
+          "url": "https://coingape.com/nvidia-plans-6-75b-investment-in-south-korean-chip-substrate-plants/"
+        }
+      ]
+    },
+    {
+      "title": "신규 툴·모델",
+      "items": [
+        {
+          "title": "구글 제미나이 3.8·3.6 플래시 API 요금 1월 1일부터 2배",
+          "summary": "구글 가격표에 예고됐던 대로 두 모델의 입력·출력·캐시 요금이 유료 전 등급에서 2배가 됐다. 표준 등급 기준 입력 100만 토큰당 0.75달러가 1.50달러, 출력 3.75달러가 7.50달러다. 출력에는 생각 토큰도 포함된다.",
+          "source": "Forkast(2026-11-06 보도)",
+          "url": "https://forkast.news/google-schedules-gemini-3-8-and-3-6-flash-api-price-increases-for-january-1-2027/"
+        },
+        {
+          "title": "리버 'River-1-Base' — 2.66조 매개변수 오픈 가중치 기반 모델",
+          "summary": "12월 31일 공개된 기반 모델로, 라이선스상 파생 모델 이름에 'River'를 넣어야 한다. 내용은 Sam on AI 브리핑 정리를 따랐고 공식 페이지는 열어보지 못했다.",
+          "source": "River(Sam on AI 경유)",
+          "url": "https://river.ai/river-1-base"
+        },
+        {
+          "title": "SpaceX 슈퍼인텔리전스 '그록 5' 베타 — 신청 기반 접근",
+          "summary": "신청자 대상 베타로 공개됐고 API 할인이 함께 안내됐다. 독립 평가기관 Artificial Analysis는 지능 지수 60점, 종합 4위로 평가했다고 한다. 공식 페이지는 열어보지 못했다.",
+          "source": "SpaceX Super Intelligence(Sam on AI 경유)",
+          "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
+          "title": "아그네스 AI, 420억 매개변수 비전-언어 모델 공개",
+          "summary": "100만 토큰 문맥을 지원하는 전문가 혼합 구조의 오픈 모델이며 DeepSWE 벤치마크 1위권이라고 알려졌다. aiweekly 요약 기준이며 수치는 직접 검증하지 않았다.",
+          "source": "aiweekly(Hugging Face 공개 기준)",
+          "url": "https://aiweekly.co/alerts/agnes-ai-opens-42b44b-active-vision-language-moe-with-1m-context-tops-deepswe"
+        }
+      ]
+    },
+    {
+      "title": "오늘의 경제 한 줄",
+      "items": [
+        {
+          "title": "국내 증시 오는 4일 개장, 시초는 오전 10시",
+          "summary": "1월 2~3일은 휴장이며 4일부터 거래가 재개된다. 코스피·코스닥은 평소보다 1시간 늦은 10시에 시작한다.",
+          "source": "코리아타임스",
+          "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+        },
+        {
+          "title": "미국 첨단기술 대중 수출통제 새 체계 1월 1일 발효",
+          "summary": "반도체 업종이 연말 약세였던 배경으로 꼽힌 조치로, 반도체 비중이 큰 한국 증시가 개장 후 어떻게 반응할지가 새해 첫 변수다.",
+          "source": "코리아타임스",
+          "url": "https://www.koreatimes.co.kr/economy/20261230/kospi-ends-year-on-weak-note-kosdaq-jumps-on-battery-biotech-stocks"
+        },
+        {
+          "title": "증권사들의 2027년 코스피 전망은 상단 6,850~8,500선",
+          "summary": "다올 6,850, IBK 8,000, 삼성증권 8,500 등 상단 전망이 갈린다. 올해 큰 폭의 등락이 잦았던 만큼 예측 폭이 넓다는 점을 감안해 볼 대목이다.",
+          "source": "SBS Biz",
+          "url": "https://biz.sbs.co.kr/article/20000355874"
+        }
+      ]
+    },
+    {
+      "title": "소상공인·마케팅 활용 포인트",
+      "items": [
+        {
+          "title": "AI 챗봇·자동화 비용, 1월 청구서 전에 점검",
+          "summary": "제미나이 플래시 두 모델 API 요금이 2배가 되어 상담봇이나 문구 자동 생성을 직접 연결해 쓰는 가게는 월 비용이 오를 수 있다.",
+          "tip": "자동 상담·문구 생성에 쓰는 모델 이름을 확인하고, 제미나이 3.8·3.6 플래시라면 이번 달 사용량 대시보드를 열어 예상 요금을 계산해 보세요. 즉답이 필요 없는 리뷰 답글·상품 설명 대량 작성은 배치 요금 등급으로 돌리면 단가가 절반 수준으로 떨어집니다."
+        },
+        {
+          "title": "AI 답변을 그대로 고객에게 보내지 않기",
+          "summary": "AP 조사에서 AI가 위급한 상황에서도 부정확한 안심을 준 사례가 나왔다. 가게 챗봇도 환불·알레르기·예약 같은 민감 안내에서 틀리면 책임은 가게에 남는다.",
+          "tip": "챗봇 자동응답에서 환불 규정, 원재료·알레르기, 영업시간 변경은 '담당자가 확인 후 안내드려요'로 넘기도록 규칙을 넣고, 이 항목만 사람이 직접 답하는 체크리스트를 만들어 두세요."
+        },
+        {
+          "title": "영상통화·메신저 사칭에 송금 전 확인 규칙",
+          "summary": "북한 조직의 작전에서 AI와 녹화된 얼굴을 쓴 사칭 영상통화가 쓰였다고 한다. 거래처·직원을 사칭한 송금 요청에 1인 사업자도 표적이 될 수 있다.",
+          "tip": "거래처 계좌 변경이나 급한 송금 요청은 영상통화가 와도 기존에 저장된 번호로 전화해 다시 확인하는 규칙을 정하세요. 이체는 2단계 인증을 켜고, 한 번에 보낼 수 있는 한도를 낮춰 두면 피해를 줄일 수 있습니다."
+        }
+      ]
+    }
+  ]
+}
